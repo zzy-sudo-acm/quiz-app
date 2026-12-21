@@ -1,0 +1,1243 @@
+[
+  {
+    "id": 61001,
+    "type": "single",
+    "topic": "链路聚合",
+    "number": 1,
+    "question": "以下关于手动负载均衡模式的链路聚合说法正确的是？",
+    "options": [
+      {
+        "key": "A",
+        "text": "手工负载分担模式下链路两端的设备相互发送LACP报文"
+      },
+      {
+        "key": "B",
+        "text": "手工负载分担模式下最多只能有4个活动端口"
+      },
+      {
+        "key": "C",
+        "text": "手工负载分担模式下可以配置活动端口的数量"
+      },
+      {
+        "key": "D",
+        "text": "手工负载分担模式下所有活动接口都参与数据的转发，分担负载流量"
+      }
+    ],
+    "answer": [
+      "D"
+    ],
+    "explanation": "手工模式无需 LACP 协商。正常工作的成员一起转发，不能像 LACP 模式那样指定最大活动数。",
+    "answerSource": "学习通 · 链路聚合 第1题 · 平台答案",
+    "source": "网络互连技术（双语）理论作业"
+  },
+  {
+    "id": 61002,
+    "type": "single",
+    "topic": "链路聚合",
+    "number": 2,
+    "question": "交换机A和交换机B采用LACP模式的链路聚合，并且所有接口加入链路聚合组，同时设置最大活动端口数量为3，则交换机A的哪个端口不是活动端口？\nSWA、SWB 的系统优先级分别为 32768、65535。按 G0/0/0 至 G0/0/3 排列，A 端口优先级依次为 100、200、300、400，B 端依次为 400、300、200、100。两端同号相连。",
+    "options": [
+      {
+        "key": "A",
+        "text": "g0/0/1"
+      },
+      {
+        "key": "B",
+        "text": "g0/0/2"
+      },
+      {
+        "key": "C",
+        "text": "g0/0/3"
+      },
+      {
+        "key": "D",
+        "text": "g0/0/0"
+      }
+    ],
+    "answer": [
+      "C"
+    ],
+    "explanation": "先比系统优先级，32768 小于 65535，由 A 选。再看 A 的端口优先级，数值 400 最大，G0/0/3 最后被选，名额只有 3 个。",
+    "answerSource": "学习通 · 链路聚合 第2题 · 平台答案",
+    "source": "网络互连技术（双语）理论作业"
+  },
+  {
+    "id": 61003,
+    "type": "single",
+    "topic": "链路聚合",
+    "number": 3,
+    "question": "链路聚合的主要目的是什么？",
+    "options": [
+      {
+        "key": "A",
+        "text": "简化网络拓扑结构"
+      },
+      {
+        "key": "B",
+        "text": "减少网络延迟"
+      },
+      {
+        "key": "C",
+        "text": "提高网络带宽并实现冗余备份"
+      },
+      {
+        "key": "D",
+        "text": "降低网络设备成本"
+      }
+    ],
+    "answer": [
+      "C"
+    ],
+    "explanation": "多条物理链路合为一条逻辑链路，既能分担流量，又能在成员故障时切换。",
+    "answerSource": "学习通 · 链路聚合 第3题 · 平台答案",
+    "source": "网络互连技术（双语）理论作业"
+  },
+  {
+    "id": 61004,
+    "type": "single",
+    "topic": "链路聚合",
+    "number": 4,
+    "question": "以下哪种协议常用于以太网链路聚合？",
+    "options": [
+      {
+        "key": "A",
+        "text": "STP (生成树协议)"
+      },
+      {
+        "key": "B",
+        "text": "OSPF (开放最短路径优先)"
+      },
+      {
+        "key": "C",
+        "text": "LACP (链路聚合控制协议)"
+      },
+      {
+        "key": "D",
+        "text": "VLAN (虚拟局域网)"
+      }
+    ],
+    "answer": [
+      "C"
+    ],
+    "explanation": "LACP 负责聚合协商。STP 防环，OSPF 选路，VLAN 划分广播域。",
+    "answerSource": "学习通 · 链路聚合 第4题 · 平台答案",
+    "source": "网络互连技术（双语）理论作业"
+  },
+  {
+    "id": 61005,
+    "type": "multiple",
+    "topic": "链路聚合",
+    "number": 5,
+    "question": "下列关于链路聚合说法正确的有？",
+    "options": [
+      {
+        "key": "A",
+        "text": "两台设备对接时需要保证两端设备上链路聚合的模式一致"
+      },
+      {
+        "key": "B",
+        "text": "GE接口和FE接口不能加入同一个Eth-Trunk接口"
+      },
+      {
+        "key": "C",
+        "text": "Eth-Trunk接口不能嵌套"
+      },
+      {
+        "key": "D",
+        "text": "GE电接口和GE光接口不能加入同一个Eth-Trunk接口"
+      }
+    ],
+    "answer": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "explanation": "按本题学习通口径四项全选。先记两端模式一致、成员类型一致、聚合口不能嵌套。光电混合限制与设备型号及版本有关。",
+    "answerSource": "学习通 · 链路聚合 第5题 · 平台答案",
+    "source": "网络互连技术（双语）理论作业"
+  },
+  {
+    "id": 61006,
+    "type": "multiple",
+    "topic": "链路聚合",
+    "number": 6,
+    "question": "链路聚合的配置方式包括哪些？",
+    "options": [
+      {
+        "key": "A",
+        "text": "基于 VLAN 的聚合"
+      },
+      {
+        "key": "B",
+        "text": "基于 STP 的聚合"
+      },
+      {
+        "key": "C",
+        "text": "动态聚合 (LACP)"
+      },
+      {
+        "key": "D",
+        "text": "静态聚合"
+      },
+      {
+        "key": "E",
+        "text": "基于 OSPF 的聚合"
+      }
+    ],
+    "answer": [
+      "C",
+      "D"
+    ],
+    "explanation": "按原题分类选静态和动态。实验中手工模式不发 LACPDU，静态 LACP 模式仍会协商。",
+    "answerSource": "学习通 · 链路聚合 第6题 · 平台答案",
+    "source": "网络互连技术（双语）理论作业"
+  },
+  {
+    "id": 61007,
+    "type": "multiple",
+    "topic": "链路聚合",
+    "number": 7,
+    "question": "链路聚合技术中，Eth-Trunk可以根据哪些参数来实现流量的负载分担？",
+    "options": [
+      {
+        "key": "A",
+        "text": "相同的协议类型"
+      },
+      {
+        "key": "B",
+        "text": "相同的源IP地址或目的IP地址"
+      },
+      {
+        "key": "C",
+        "text": "相同的源MAC地址或目的MAC地址"
+      },
+      {
+        "key": "D",
+        "text": "相同的源端口号或目的端口号"
+      }
+    ],
+    "answer": [
+      "B",
+      "C"
+    ],
+    "explanation": "按本题的 Eth-Trunk 配置范围，认源或目的 MAC、IP。其他设备的哈希能力可能更丰富。",
+    "answerSource": "学习通 · 链路聚合 第7题 · 平台答案",
+    "source": "网络互连技术（双语）理论作业"
+  },
+  {
+    "id": 61008,
+    "type": "multiple",
+    "topic": "链路聚合",
+    "number": 8,
+    "question": "手工链路聚合模式下的Eth-Trunk端口，其传输速率与（ ）有关。",
+    "options": [
+      {
+        "key": "A",
+        "text": "成员端口上是否配置了IP地址"
+      },
+      {
+        "key": "B",
+        "text": "成员端口的带宽"
+      },
+      {
+        "key": "C",
+        "text": "成员端口处于公网还是私网"
+      },
+      {
+        "key": "D",
+        "text": "成员端口的数量"
+      }
+    ],
+    "answer": [
+      "B",
+      "D"
+    ],
+    "explanation": "总带宽看参与转发的成员数量和各成员速率。单条流通常仍走一条成员链路。",
+    "answerSource": "学习通 · 链路聚合 第8题 · 平台答案",
+    "source": "网络互连技术（双语）理论作业"
+  },
+  {
+    "id": 61009,
+    "type": "multiple",
+    "topic": "链路聚合",
+    "number": 9,
+    "question": "链路聚合有什么作用？",
+    "options": [
+      {
+        "key": "A",
+        "text": "便于对数据进行分析"
+      },
+      {
+        "key": "B",
+        "text": "提升网络可靠性"
+      },
+      {
+        "key": "C",
+        "text": "增加带宽"
+      },
+      {
+        "key": "D",
+        "text": "实现负载分担"
+      }
+    ],
+    "answer": [
+      "B",
+      "C",
+      "D"
+    ],
+    "explanation": "把多条物理链路捆绑，能分担负载、增加可用带宽，并在部分链路中断时提供冗余。",
+    "answerSource": "学习通 · 链路聚合 第9题 · 平台答案",
+    "source": "网络互连技术（双语）理论作业"
+  },
+  {
+    "id": 61010,
+    "type": "multiple",
+    "topic": "ACL 和 AAA",
+    "number": 1,
+    "question": "下面哪些属于二层ACL？",
+    "options": [
+      {
+        "key": "A",
+        "text": "rule 20 permit source-mac 0203-0405-0607"
+      },
+      {
+        "key": "B",
+        "text": "rule 15 permit vlan-id 100"
+      },
+      {
+        "key": "C",
+        "text": "rule 25 permit source 192.168.1.1 0.0.0.0"
+      },
+      {
+        "key": "D",
+        "text": "rule 10 permit l2-protocol arp"
+      }
+    ],
+    "answer": [
+      "A",
+      "B",
+      "D"
+    ],
+    "explanation": "看匹配字段。MAC、VLAN ID 和 ARP 这种二层协议类型都在二层，192.168.1.1 是三层地址。",
+    "answerSource": "学习通 · ACL 和 AAA 第1题 · 平台答案",
+    "source": "网络互连技术（双语）理论作业"
+  },
+  {
+    "id": 61011,
+    "type": "multiple",
+    "topic": "ACL 和 AAA",
+    "number": 2,
+    "question": "目前，公司有一个网络管理员，公司网络中的AR2200通过Telnet直接输入密码后就可以实现远程管理。新来了两个网络管理员后，公司希望给所有的管理员分配各自的用户名与密码，以及不同的权限等级。那么应该如何操作呢？（ ）",
+    "options": [
+      {
+        "key": "A",
+        "text": "每个管理员在运行Telnet命令时，使用设备的不同公网IP地址"
+      },
+      {
+        "key": "B",
+        "text": "在配置每个管理员的账号时，需要配置不同的权限级别"
+      },
+      {
+        "key": "C",
+        "text": "在AAA视图下配置3个用户名和各自对应的密码"
+      },
+      {
+        "key": "D",
+        "text": "Telnet配置的用户认证模式必须选择AAA模式"
+      }
+    ],
+    "answer": [
+      "B",
+      "C",
+      "D"
+    ],
+    "explanation": "三人分开管理要同时做三件事，VTY 选 AAA，在 AAA 下建独立用户，再分别授权。登录地址可以相同。",
+    "answerSource": "学习通 · ACL 和 AAA 第2题 · 平台答案",
+    "source": "网络互连技术（双语）理论作业"
+  },
+  {
+    "id": 61012,
+    "type": "multiple",
+    "topic": "ACL 和 AAA",
+    "number": 3,
+    "question": "网络管理员在路由器RTA上使用ACL 2000过滤数据包，则下列描述中正确的是（ ）。\n主机 A 为 10.0.1.1/24，B 为 10.0.2.1/24。RTA 上的 ACL 2000 只有一条规则：\nrule 5 deny source 10.0.1.0 0.0.0.255",
+    "options": [
+      {
+        "key": "A",
+        "text": "RTA转发来自主机A的数据包"
+      },
+      {
+        "key": "B",
+        "text": "RTA转发来自主机B的数据包"
+      },
+      {
+        "key": "C",
+        "text": "RTA丢弃来自主机A的数据包"
+      },
+      {
+        "key": "D",
+        "text": "RTA丢弃来自主机B的数据包"
+      }
+    ],
+    "answer": [
+      "B",
+      "C"
+    ],
+    "explanation": "通配符 0.0.0.255 忽略末字节。A 命中 deny，B 在 10.0.2.0/24，未命中该过滤规则，按题意放行。",
+    "answerSource": "学习通 · ACL 和 AAA 第3题 · 平台答案",
+    "source": "网络互连技术（双语）理论作业"
+  },
+  {
+    "id": 61013,
+    "type": "multiple",
+    "topic": "ACL 和 AAA",
+    "number": 4,
+    "question": "在路由器RTA上使用以下ACL匹配路由条目，则下列哪些条目将被匹配上？（ ）\n[RTA]acl 2002\n[RTA-acl-basic-2002]rule deny source 172.16.1.1 0.0.0.0\n[RTA-acl-basic-2002]rule deny source 172.16.0.0 0.0.255.255",
+    "options": [
+      {
+        "key": "A",
+        "text": "172.16.1.1/32"
+      },
+      {
+        "key": "B",
+        "text": "172.18.0.0/16"
+      },
+      {
+        "key": "C",
+        "text": "192.17.0.0/24"
+      },
+      {
+        "key": "D",
+        "text": "172.16.1.0/24"
+      }
+    ],
+    "answer": [
+      "A",
+      "D"
+    ],
+    "explanation": "题目问能否匹配。第二条覆盖 172.16.0.0/16，所以两条 172.16 开头的地址都在范围内。deny 是匹配后的动作。",
+    "answerSource": "学习通 · ACL 和 AAA 第4题 · 平台答案",
+    "source": "网络互连技术（双语）理论作业"
+  },
+  {
+    "id": 61014,
+    "type": "multiple",
+    "topic": "ACL 和 AAA",
+    "number": 5,
+    "question": "ACL中每条规则都有相应的规则编号表示匹配顺序，在如下所示的配置中，关于两条规则的编号描述正确的是（ ）。\n[RTA]acl 2002\n[RTA-acl-basic-2002]rule permit source 20.1.1.10\n[RTA-acl-basic-2002]rule permit source 20.1.1.10",
+    "options": [
+      {
+        "key": "A",
+        "text": "第一条规则的顺序编号是5"
+      },
+      {
+        "key": "B",
+        "text": "第二条规则的顺序编号是10"
+      },
+      {
+        "key": "C",
+        "text": "第二条规则的顺序编号是2"
+      },
+      {
+        "key": "D",
+        "text": "第一条规则的顺序编号是1"
+      }
+    ],
+    "answer": [
+      "A",
+      "B"
+    ],
+    "explanation": "本题考默认编号步长。未手写编号时从 5 开始，按 5、10、15 递增。",
+    "answerSource": "学习通 · ACL 和 AAA 第5题 · 平台答案",
+    "source": "网络互连技术（双语）理论作业"
+  },
+  {
+    "id": 61015,
+    "type": "multiple",
+    "topic": "ACL 和 AAA",
+    "number": 6,
+    "question": "ACL可分为如下哪些类别?",
+    "options": [
+      {
+        "key": "A",
+        "text": "高级ACL"
+      },
+      {
+        "key": "B",
+        "text": "用户自定义ACL"
+      },
+      {
+        "key": "C",
+        "text": "基本ACL"
+      },
+      {
+        "key": "D",
+        "text": "二层ACL"
+      }
+    ],
+    "answer": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "explanation": "四类都有。常考编号是基本 2000 段、高级 3000 段、二层 4000 段，另有用户自定义 ACL。",
+    "answerSource": "学习通 · ACL 和 AAA 第6题 · 平台答案",
+    "source": "网络互连技术（双语）理论作业"
+  },
+  {
+    "id": 61016,
+    "type": "multiple",
+    "topic": "ACL 和 AAA",
+    "number": 7,
+    "question": "基于ACL规则，ACL可以划分为以下哪些类？",
+    "options": [
+      {
+        "key": "A",
+        "text": "三层ACL"
+      },
+      {
+        "key": "B",
+        "text": "二层ACL"
+      },
+      {
+        "key": "C",
+        "text": "基本ACL"
+      },
+      {
+        "key": "D",
+        "text": "高级ACL"
+      }
+    ],
+    "answer": [
+      "B",
+      "C",
+      "D"
+    ],
+    "explanation": "在给出的选项中，课程分类用基本、高级、二层。“三层 ACL”在这里不是单独列出的一类。",
+    "answerSource": "学习通 · ACL 和 AAA 第7题 · 平台答案",
+    "source": "网络互连技术（双语）理论作业"
+  },
+  {
+    "id": 61017,
+    "type": "multiple",
+    "topic": "ACL 和 AAA",
+    "number": 8,
+    "question": "用Telnet方式登录路由器时，可以选择哪几种认证方式？（ ）",
+    "options": [
+      {
+        "key": "A",
+        "text": "MD5密文认证"
+      },
+      {
+        "key": "B",
+        "text": "Password认证"
+      },
+      {
+        "key": "C",
+        "text": "不认证"
+      },
+      {
+        "key": "D",
+        "text": "AAA本地认证"
+      }
+    ],
+    "answer": [
+      "B",
+      "D"
+    ],
+    "explanation": "学习通按 Password 和 AAA 两种认证方式给分。none 表示跳过认证，MD5 也不是这里的登录模式。",
+    "answerSource": "学习通 · ACL 和 AAA 第8题 · 平台答案",
+    "source": "网络互连技术（双语）理论作业"
+  },
+  {
+    "id": 61018,
+    "type": "single",
+    "topic": "ACL 和 AAA",
+    "number": 9,
+    "question": "关于访问控制列表编号与类型的对应关系，下列描述中正确的是：（ ）",
+    "options": [
+      {
+        "key": "A",
+        "text": "基本的访问控制列表编号范围是1000~2999"
+      },
+      {
+        "key": "B",
+        "text": "基于接口的访问控制列表编号范围是1000~2000"
+      },
+      {
+        "key": "C",
+        "text": "二层的访问控制列表编号范围是4000~4999"
+      },
+      {
+        "key": "D",
+        "text": "高级的访问控制列表编号范围是3000~4000"
+      }
+    ],
+    "answer": [
+      "C"
+    ],
+    "explanation": "基本 2000～2999，高级 3000～3999，二层 4000～4999。每段最后一个数是 999 结尾。",
+    "answerSource": "学习通 · ACL 和 AAA 第9题 · 平台答案",
+    "source": "网络互连技术（双语）理论作业"
+  },
+  {
+    "id": 61019,
+    "type": "single",
+    "topic": "ACL 和 AAA",
+    "number": 10,
+    "question": "高级ACL的编号范围是？",
+    "options": [
+      {
+        "key": "A",
+        "text": "3000-3999"
+      },
+      {
+        "key": "B",
+        "text": "2000-2999"
+      },
+      {
+        "key": "C",
+        "text": "4000-4999"
+      },
+      {
+        "key": "D",
+        "text": "5000-5999"
+      }
+    ],
+    "answer": [
+      "A"
+    ],
+    "explanation": "高级 ACL 从 3000 开始，到 3999 为止。4000 已是二层 ACL。",
+    "answerSource": "学习通 · ACL 和 AAA 第10题 · 平台答案",
+    "source": "网络互连技术（双语）理论作业"
+  },
+  {
+    "id": 61020,
+    "type": "single",
+    "topic": "ACL 和 AAA",
+    "number": 11,
+    "question": "一台AR2220路由器上使用了以下ACL配置来过滤数据包，则下列描述中正确的是（ ）。\n[RTA]acl 2001\n[RTA-acl-basic-2001]rule permit source 10.0.1.0 0.0.0.255\n[RTA-acl-basic-2001]rule deny source 10.0.1.0 0.0.0.255",
+    "options": [
+      {
+        "key": "A",
+        "text": "该ACL配置有误"
+      },
+      {
+        "key": "B",
+        "text": "以上选项都不正确"
+      },
+      {
+        "key": "C",
+        "text": "10.0.1.0/24网段的数据包将被允许"
+      },
+      {
+        "key": "D",
+        "text": "10.0.1.0/24网段的数据包将被拒绝"
+      }
+    ],
+    "answer": [
+      "C"
+    ],
+    "explanation": "默认按规则编号从小到大，第一次命中就停止。前面的 permit 已命中，后面的 deny 不再检查。",
+    "answerSource": "学习通 · ACL 和 AAA 第11题 · 平台答案",
+    "source": "网络互连技术（双语）理论作业"
+  },
+  {
+    "id": 61021,
+    "type": "single",
+    "topic": "ACL 和 AAA",
+    "number": 12,
+    "question": "下列哪项参数不能用于高级访问控制列表？（ ）",
+    "options": [
+      {
+        "key": "A",
+        "text": "协议号"
+      },
+      {
+        "key": "B",
+        "text": "目标端口号"
+      },
+      {
+        "key": "C",
+        "text": "物理接口"
+      },
+      {
+        "key": "D",
+        "text": "时间范围"
+      }
+    ],
+    "answer": [
+      "C"
+    ],
+    "explanation": "高级 ACL 能匹配协议、端口和时间段。物理接口是这里应用过滤策略的位置。",
+    "answerSource": "学习通 · ACL 和 AAA 第12题 · 平台答案",
+    "source": "网络互连技术（双语）理论作业"
+  },
+  {
+    "id": 61022,
+    "type": "single",
+    "topic": "ACL 和 AAA",
+    "number": 13,
+    "question": "在路由器RTA上完成以下ACL配置，下列描述中正确的是（ ）。\n[RTA]acl 2001\n[RTA-acl-basic-2001]rule 20 permit source 20.1.1.0 0.0.0.255\n[RTA-acl-basic-2001]rule 10 deny source 20.1.1.0 0.0.0.255",
+    "options": [
+      {
+        "key": "A",
+        "text": "VRP系统将会按照顺序编号先匹配第二条规则“deny source 20.1.1.0 0.0.0.255”"
+      },
+      {
+        "key": "B",
+        "text": "VRP系统不会调整顺序编号，但是会先匹配第一条配置的规则“20.1.1.0 0.0.0.255”"
+      },
+      {
+        "key": "C",
+        "text": "VRP系统将会自动按配置先后顺序调整第一条规则的顺序编号为5"
+      },
+      {
+        "key": "D",
+        "text": "配置错误，规则的顺序编号必须从小到大配置"
+      }
+    ],
+    "answer": [
+      "A"
+    ],
+    "explanation": "默认按编号从小到大，先执行 rule 10，再看是否需要执行 rule 20。输入顺序不改变显式编号。",
+    "answerSource": "学习通 · ACL 和 AAA 第13题 · 平台答案",
+    "source": "网络互连技术（双语）理论作业"
+  },
+  {
+    "id": 61023,
+    "type": "single",
+    "topic": "ACL 和 AAA",
+    "number": 14,
+    "question": "网络管理员希望主机A不能访问WebServer，但是不限制其访问其他服务器，则下列RTA的ACL中能够满足需求的是（ ）。\n主机A（10.1.1.1/24）—RTA（右侧GE0/0/0）—WebServer（202.100.1.12/24）。",
+    "options": [
+      {
+        "key": "A",
+        "text": "rule deny udp source 10.1.1.10 destination 202.100.1.12 0.0.0.0 destination-port eq 80"
+      },
+      {
+        "key": "B",
+        "text": "rule deny tcp source 10.1.1.10 destination 202.100.1.12 0.0.0.0 destination-port eq 21"
+      },
+      {
+        "key": "C",
+        "text": "rule deny udp source 10.1.1.10 destination 202.100.1.12 0.0.0.0 destination-port eq 21"
+      },
+      {
+        "key": "D",
+        "text": "rule deny tcp source 10.1.1.10 destination 202.100.1.12 0.0.0.0 destination-port eq 80"
+      }
+    ],
+    "answer": [
+      "D"
+    ],
+    "explanation": "学习通选 D，考的是 HTTP 用 TCP 目的端口 80。图中主机是 10.1.1.1，四个选项却都写成 10.1.1.10。实际配置应按图改源地址并精确匹配。",
+    "answerSource": "学习通 · ACL 和 AAA 第14题 · 平台答案",
+    "source": "网络互连技术（双语）理论作业"
+  },
+  {
+    "id": 61024,
+    "type": "single",
+    "topic": "NAT",
+    "number": 1,
+    "question": "地址转换技术（NAT）的优点不包括：（ ）",
+    "options": [
+      {
+        "key": "A",
+        "text": "地址转换能够处理IP报头加密的情况"
+      },
+      {
+        "key": "B",
+        "text": "地址转换可以屏蔽内部网络的用户，提高内部网络的安全性"
+      },
+      {
+        "key": "C",
+        "text": "地址转换可以使内部局域网的许多主机共享一个IP地址上网"
+      },
+      {
+        "key": "D",
+        "text": "地址转换可以使内部络用户私有IP地址方便地访问Internet"
+      }
+    ],
+    "answer": [
+      "A"
+    ],
+    "explanation": "NAT 要改 IP 地址，受保护的 IP 头不能随意改写。留意题目问的是“不包括”。",
+    "answerSource": "学习通 · NAT 第1题 · 平台答案",
+    "source": "网络互连技术（双语）理论作业"
+  },
+  {
+    "id": 61025,
+    "type": "single",
+    "topic": "NAT",
+    "number": 2,
+    "question": "RTA使用NAT技术，且通过定义地址池来实现多对多的非NAPT地址转换，使私网主机能够访问公网。假设地址池中仅有两个公网IP地址，并且已经分配给主机A与B做了地址转换，此时若主机C也希望访问公网，则下列描述中正确的是（ ）。\nA、B、C 经交换机连接 RTA，公网地址池为 200.10.10.1 和 200.10.10.2。",
+    "options": [
+      {
+        "key": "A",
+        "text": "RTA分配最后一个公网地址给主机C，主机B被踢下线"
+      },
+      {
+        "key": "B",
+        "text": "所有主机轮流使用公网地址，都可以访问公网"
+      },
+      {
+        "key": "C",
+        "text": "RTA分配第一个公网地址给主机C，主机A被踢下线"
+      },
+      {
+        "key": "D",
+        "text": "主机C无法分配到公网地址，不能访问公网"
+      }
+    ],
+    "answer": [
+      "D"
+    ],
+    "explanation": "No-PAT 同时一对一占用公网地址，两个都占满后，C 只能等映射释放。",
+    "answerSource": "学习通 · NAT 第2题 · 平台答案",
+    "source": "网络互连技术（双语）理论作业"
+  },
+  {
+    "id": 61026,
+    "type": "single",
+    "topic": "NAT",
+    "number": 3,
+    "question": "下面选项中，能使一台IP地址为10.0.0.1的主机访问Internet的必要技术是?",
+    "options": [
+      {
+        "key": "A",
+        "text": "NAT"
+      },
+      {
+        "key": "B",
+        "text": "静态路由"
+      },
+      {
+        "key": "C",
+        "text": "动态路由"
+      },
+      {
+        "key": "D",
+        "text": "路由引入"
+      }
+    ],
+    "answer": [
+      "A"
+    ],
+    "explanation": "10.0.0.1 是私有 IPv4 地址。按题设直接访问公网，出口需要地址转换，仅添加路由无法解决公网回程。",
+    "answerSource": "学习通 · NAT 第3题 · 平台答案",
+    "source": "网络互连技术（双语）理论作业"
+  },
+  {
+    "id": 61027,
+    "type": "single",
+    "topic": "NAT",
+    "number": 4,
+    "question": "某公司的网络中有50个私网IP地址，网络管理员使用NAT技术接入公网，且该公司仅有一个公网地址可用，则下列哪种NAT转换方式符合要求？（ ）",
+    "options": [
+      {
+        "key": "A",
+        "text": "动态转换"
+      },
+      {
+        "key": "B",
+        "text": "静态转换"
+      },
+      {
+        "key": "C",
+        "text": "Easy IP"
+      },
+      {
+        "key": "D",
+        "text": "NAPT"
+      }
+    ],
+    "answer": [
+      "C"
+    ],
+    "explanation": "学习通选 Easy IP。课件把复用出口接口地址单列为 Easy IP，它本质上也复用端口。若只说一个公网地址，广义 NAPT 同样能实现共享。",
+    "answerSource": "学习通 · NAT 第4题 · 平台答案",
+    "source": "网络互连技术（双语）理论作业"
+  },
+  {
+    "id": 61028,
+    "type": "single",
+    "topic": "NAT",
+    "number": 5,
+    "question": "为了使主机A能访问公网，且公网用户也能主动访问主机A，此时在路由器R1上应该配置哪种NAT转换模式？（ ）\n主机A—SWA—R1（私网/公网边界）—R2—Internet。",
+    "options": [
+      {
+        "key": "A",
+        "text": "Easy IP"
+      },
+      {
+        "key": "B",
+        "text": "NAPT"
+      },
+      {
+        "key": "C",
+        "text": "静态NAT"
+      },
+      {
+        "key": "D",
+        "text": "动态NAT"
+      }
+    ],
+    "answer": [
+      "C"
+    ],
+    "explanation": "固定的一对一映射可让外部主动找到内网主机。普通动态转换依赖内网先建立映射。",
+    "answerSource": "学习通 · NAT 第5题 · 平台答案",
+    "source": "网络互连技术（双语）理论作业"
+  },
+  {
+    "id": 61029,
+    "type": "single",
+    "topic": "NAT",
+    "number": 6,
+    "question": "以下描述中属于Easy IP特有的特征是哪一项?",
+    "options": [
+      {
+        "key": "A",
+        "text": "每一个私有地址都具有一个公网地址与之对应转换"
+      },
+      {
+        "key": "B",
+        "text": "在进行网络地址转换的时候不会转换端口号"
+      },
+      {
+        "key": "C",
+        "text": "公网地址可以不固定"
+      },
+      {
+        "key": "D",
+        "text": "当公网地址分配完之后剩余的私网地址不能再进行转换"
+      }
+    ],
+    "answer": [
+      "C"
+    ],
+    "explanation": "Easy IP 使用出口接口当前的地址，因此也适用于拨号动态获取公网 IP 的场景。",
+    "answerSource": "学习通 · NAT 第6题 · 平台答案",
+    "source": "网络互连技术（双语）理论作业"
+  },
+  {
+    "id": 61030,
+    "type": "single",
+    "topic": "NAT",
+    "number": 7,
+    "question": "NAPT允许多个私网IP地址通过不同的端口号映射到同一个公网IP地址，则下列关于NAPT中端口号的描述，正确的是（ ）。",
+    "options": [
+      {
+        "key": "A",
+        "text": "必须手动配置端口号和私网地址的对应关系"
+      },
+      {
+        "key": "B",
+        "text": "不需要做任何关于端口号的配置"
+      },
+      {
+        "key": "C",
+        "text": "只需要配置端口号的范围"
+      },
+      {
+        "key": "D",
+        "text": "需要使用ACL分配端口号"
+      }
+    ],
+    "answer": [
+      "B"
+    ],
+    "explanation": "普通出站 NAPT 自动维护端口映射。手动指定对外服务端口是 NAT Server 的典型场景。",
+    "answerSource": "学习通 · NAT 第7题 · 平台答案",
+    "source": "网络互连技术（双语）理论作业"
+  },
+  {
+    "id": 61031,
+    "type": "multiple",
+    "topic": "NAT",
+    "number": 8,
+    "question": "下面关于NAT的描述中，正确的是：（ ）",
+    "options": [
+      {
+        "key": "A",
+        "text": "NAT的全称是网络地址转换，又称为地址翻译"
+      },
+      {
+        "key": "B",
+        "text": "NAT通常用来实现私网网络地址与公用网络地址之间的转换"
+      },
+      {
+        "key": "C",
+        "text": "当使用私网地址的内部网络的主机访问外部公用网络时，一定不需要NAT"
+      },
+      {
+        "key": "D",
+        "text": "NAT技术为解决IP地址紧张问题提供了很大的帮助"
+      }
+    ],
+    "answer": [
+      "A",
+      "B",
+      "D"
+    ],
+    "explanation": "NAT 把私网地址转换成公网可用地址，多台设备共享地址可缓解 IPv4 地址紧张。C 的“一定不需要”错误。",
+    "answerSource": "学习通 · NAT 第8题 · 平台答案",
+    "source": "网络互连技术（双语）理论作业"
+  },
+  {
+    "id": 61032,
+    "type": "single",
+    "topic": "DHCP",
+    "number": 1,
+    "question": "一台windows主机初次启动，如果无法从DHCP服务器处获取地址，那么此主机可能会使用下列哪一个IP地址？",
+    "options": [
+      {
+        "key": "A",
+        "text": "169.254.1.1"
+      },
+      {
+        "key": "B",
+        "text": "0.0.0.0"
+      },
+      {
+        "key": "C",
+        "text": "127.0.0.1"
+      },
+      {
+        "key": "D",
+        "text": "255.255.255.255"
+      }
+    ],
+    "answer": [
+      "A"
+    ],
+    "explanation": "Windows 自动私有地址常见于 169.254.0.0/16。127.0.0.1 是环回，255.255.255.255 是受限广播。",
+    "answerSource": "学习通 · DHCP 第1题 · 平台答案",
+    "source": "网络互连技术（双语）理论作业"
+  },
+  {
+    "id": 61033,
+    "type": "single",
+    "topic": "DHCP",
+    "number": 2,
+    "question": "DHCP地址池租期默认是多久?",
+    "options": [
+      {
+        "key": "A",
+        "text": "1周"
+      },
+      {
+        "key": "B",
+        "text": "1小时"
+      },
+      {
+        "key": "C",
+        "text": "1天"
+      },
+      {
+        "key": "D",
+        "text": "1月"
+      }
+    ],
+    "answer": [
+      "C"
+    ],
+    "explanation": "按实验所用华为 VRP 默认值记 1 天，即 24 小时。租期可以改。",
+    "answerSource": "学习通 · DHCP 第2题 · 平台答案",
+    "source": "网络互连技术（双语）理论作业"
+  },
+  {
+    "id": 61034,
+    "type": "single",
+    "topic": "DHCP",
+    "number": 3,
+    "question": "DHCP客户端想发现当前网络中的DHCP服务器端时发送哪种DHCP报文？",
+    "options": [
+      {
+        "key": "A",
+        "text": "DHCP DISCOVER"
+      },
+      {
+        "key": "B",
+        "text": "DHCP RELEASE"
+      },
+      {
+        "key": "C",
+        "text": "DHCP REQUEST"
+      },
+      {
+        "key": "D",
+        "text": "DHCP OFFER"
+      }
+    ],
+    "answer": [
+      "A"
+    ],
+    "explanation": "首次获取按 Discover、Offer、Request、ACK 走。客户端先发 Discover 寻找服务器。",
+    "answerSource": "学习通 · DHCP 第3题 · 平台答案",
+    "source": "网络互连技术（双语）理论作业"
+  },
+  {
+    "id": 61035,
+    "type": "single",
+    "topic": "DHCP",
+    "number": 4,
+    "question": "DHCP 客户端想要离开网络时发送哪种 DHCP 报文？",
+    "options": [
+      {
+        "key": "A",
+        "text": "DHCP RELEASE"
+      },
+      {
+        "key": "B",
+        "text": "DHCP ACK"
+      },
+      {
+        "key": "C",
+        "text": "DHCP REQUEST"
+      },
+      {
+        "key": "D",
+        "text": "DHCP DISCOVER"
+      }
+    ],
+    "answer": [
+      "A"
+    ],
+    "explanation": "客户端主动归还地址发 Release，服务器确认租约才发 ACK。",
+    "answerSource": "学习通 · DHCP 第4题 · 平台答案",
+    "source": "网络互连技术（双语）理论作业"
+  },
+  {
+    "id": 61036,
+    "type": "single",
+    "topic": "DHCP",
+    "number": 5,
+    "question": "DHCP客户端在租期到达哪个比例时第一次发送续租报文？",
+    "options": [
+      {
+        "key": "A",
+        "text": "0.875"
+      },
+      {
+        "key": "B",
+        "text": "0.5"
+      },
+      {
+        "key": "C",
+        "text": "1"
+      },
+      {
+        "key": "D",
+        "text": "0.25"
+      }
+    ],
+    "answer": [
+      "B"
+    ],
+    "explanation": "首次续租 T1 默认是 50%，重绑定 T2 默认是 87.5%。8 小时租期对应第 4 和第 7 小时。",
+    "answerSource": "学习通 · DHCP 第5题 · 平台答案",
+    "source": "网络互连技术（双语）理论作业"
+  },
+  {
+    "id": 61037,
+    "type": "single",
+    "topic": "DHCP",
+    "number": 6,
+    "question": "以下关于DHCP协议的使用场景说法正确的是？",
+    "options": [
+      {
+        "key": "A",
+        "text": "DHCP中继接收到DHCP请求或应答报文后，不修改报文格式直接进行转发"
+      },
+      {
+        "key": "B",
+        "text": "网络中不允许出现多个DHCP服务器"
+      },
+      {
+        "key": "C",
+        "text": "DHCP客户端和DHCP服务器必须连接到同一个交换机"
+      },
+      {
+        "key": "D",
+        "text": "如果DHCP客户端和DHCP服务器不在同一个网段，需要通过DHCP中继来转发DHCP报文"
+      }
+    ],
+    "answer": [
+      "D"
+    ],
+    "explanation": "初始广播通常过不了路由器。中继填入网关地址等信息再转发，服务器据此选池。",
+    "answerSource": "学习通 · DHCP 第6题 · 平台答案",
+    "source": "网络互连技术（双语）理论作业"
+  },
+  {
+    "id": 61038,
+    "type": "multiple",
+    "topic": "DHCP",
+    "number": 7,
+    "question": "DHCP包含以下哪些报文类型？",
+    "options": [
+      {
+        "key": "A",
+        "text": "DHCP Offer"
+      },
+      {
+        "key": "B",
+        "text": "DHCP Request"
+      },
+      {
+        "key": "C",
+        "text": "DHCP NAK"
+      },
+      {
+        "key": "D",
+        "text": "DHCP Discover"
+      }
+    ],
+    "answer": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "explanation": "四项都是 DHCP 报文。NAK 也属于 DHCP，用于否定客户端的请求。",
+    "answerSource": "学习通 · DHCP 第7题 · 平台答案",
+    "source": "网络互连技术（双语）理论作业"
+  },
+  {
+    "id": 61039,
+    "type": "multiple",
+    "topic": "DHCP",
+    "number": 8,
+    "question": "在DHCP运行过程中，会交互多种报文类型,那么下列哪些报文是从客户端发往服务器的?",
+    "options": [
+      {
+        "key": "A",
+        "text": "DHCP REQUEST"
+      },
+      {
+        "key": "B",
+        "text": "DHCP DISCOVER"
+      },
+      {
+        "key": "C",
+        "text": "DHCP RELEASE"
+      },
+      {
+        "key": "D",
+        "text": "DHCP NAK"
+      }
+    ],
+    "answer": [
+      "A",
+      "B",
+      "C"
+    ],
+    "explanation": "客户端找服务器、请求地址、归还租约，分别是 Discover、Request、Release。NAK 由服务器发出。",
+    "answerSource": "学习通 · DHCP 第8题 · 平台答案",
+    "source": "网络互连技术（双语）理论作业"
+  }
+]

@@ -1,13 +1,15 @@
 <!doctype html>
 <html lang="zh-CN">
-<head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"><meta name="theme-color" content="#f2f4f8"><meta name="description" content="云计算与马原选择题练习，支持答题卡、错题和收藏。"><title>云计算选择题 | 刷题簿</title><link rel="icon" href="./icon.svg"><link rel="manifest" href="./manifest.json"><link rel="stylesheet" href="./style.css"><script src="./app.js" defer></script></head>
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"><meta name="theme-color" content="#f2f4f8"><meta name="description" content="网络互联、云计算与马原选择题练习，支持答题卡、错题和收藏。"><title>云计算选择题 | 刷题簿</title><link rel="icon" href="./icon.svg"><link rel="manifest" href="./manifest.json"><link rel="stylesheet" href="./style.css"><script src="./app.js" defer></script></head>
 <body>
 <a href="#questionText" class="skip-link">跳到题目</a>
 <header class="topbar">
   <a class="brand" href="./"><span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 5h7v15H4zM13 5h7v15h-7M7 9h1M16 9h1M7 13h1M16 13h1"/></svg></span>刷题簿</a>
   <div class="header-actions">
     <select id="bankSelect" aria-label="切换题库">
-      <option value="cloud">云计算</option>
+      <option value="network">互联原题</option>
+      <option value="mock">互联模拟</option>
+      <option value="cloud" selected>云计算</option>
       <option value="mayuan">马原</option>
       <option value="imported" hidden>我的题库</option>
     </select>

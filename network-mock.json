@@ -1,0 +1,1423 @@
+[
+  {
+    "id": 62001,
+    "type": "single",
+    "topic": "A 卷 · 易错命令",
+    "number": 1,
+    "question": "PC 接 R1 的 G0/0/0，服务器接 G0/0/1。要在靠服务器的接口拦截 PC 发往服务器的 Telnet 请求，ACL 3001 应怎样应用？",
+    "options": [
+      {
+        "key": "A",
+        "text": "G0/0/1 下 traffic-filter inbound acl 3001"
+      },
+      {
+        "key": "B",
+        "text": "G0/0/1 下 traffic-filter outbound acl 3001"
+      },
+      {
+        "key": "C",
+        "text": "G0/0/0 下 traffic-filter outbound acl 3001"
+      },
+      {
+        "key": "D",
+        "text": "G0/0/1 下 nat outbound 3001"
+      }
+    ],
+    "answer": [
+      "B"
+    ],
+    "explanation": "沿请求走一遍。包从 0 口进 R1，从 1 口出 R1。在 1 口过滤就是 outbound。",
+    "source": "实验 2（2）",
+    "answerSource": "模拟 A 卷 · 第1题 · 实验 2（2）"
+  },
+  {
+    "id": 62002,
+    "type": "single",
+    "topic": "A 卷 · 易错命令",
+    "number": 2,
+    "question": "只拦截发往 10.1.3.1 的 IPv4 Ping 回显请求，允许该主机发回的回显应答。高级 ACL 该匹配什么？",
+    "options": [
+      {
+        "key": "A",
+        "text": "TCP，目的端口 23"
+      },
+      {
+        "key": "B",
+        "text": "UDP，目的端口 7"
+      },
+      {
+        "key": "C",
+        "text": "ICMP，目的地址 10.1.3.1，类型 echo"
+      },
+      {
+        "key": "D",
+        "text": "ICMP，源地址 10.1.3.1，类型 echo-reply"
+      }
+    ],
+    "answer": [
+      "C"
+    ],
+    "explanation": "Ping 用 ICMP，不查端口。发往目标的是 echo，请求的反方向才是 echo-reply。",
+    "source": "实验 2（2）",
+    "answerSource": "模拟 A 卷 · 第2题 · 实验 2（2）"
+  },
+  {
+    "id": 62003,
+    "type": "single",
+    "topic": "A 卷 · 易错命令",
+    "number": 3,
+    "question": "在 VTY 视图输入 authentication-mode aaa 后，下一步要创建本地管理账号。应在哪里用哪组命令？",
+    "options": [
+      {
+        "key": "A",
+        "text": "AAA 视图，local-user … password … 和 local-user … service-type telnet"
+      },
+      {
+        "key": "B",
+        "text": "VTY 视图，ppp chap user …"
+      },
+      {
+        "key": "C",
+        "text": "系统视图，set authentication password …"
+      },
+      {
+        "key": "D",
+        "text": "接口视图，authentication-mode password"
+      }
+    ],
+    "answer": [
+      "A"
+    ],
+    "explanation": "VTY 指定登录时怎么验证。AAA 视图才负责建本地账号、指定服务和权限。",
+    "source": "实验 3",
+    "answerSource": "模拟 A 卷 · 第3题 · 实验 3"
+  },
+  {
+    "id": 62004,
+    "type": "single",
+    "topic": "A 卷 · 易错命令",
+    "number": 4,
+    "question": "路由器已经在接口下配置 dhcp select interface。现在要给客户端下发 DNS 10.0.12.2，在该接口下补哪条命令？",
+    "options": [
+      {
+        "key": "A",
+        "text": "dns-list 10.0.12.2"
+      },
+      {
+        "key": "B",
+        "text": "dhcp select dns-list 10.0.12.2"
+      },
+      {
+        "key": "C",
+        "text": "dhcp relay server-ip 10.0.12.2"
+      },
+      {
+        "key": "D",
+        "text": "dhcp server dns-list 10.0.12.2"
+      }
+    ],
+    "answer": [
+      "D"
+    ],
+    "explanation": "接口池写 dhcp server dns-list，全局池视图直接写 dns-list。select 用来选工作方式。",
+    "source": "实验 6",
+    "answerSource": "模拟 A 卷 · 第4题 · 实验 6"
+  },
+  {
+    "id": 62005,
+    "type": "single",
+    "topic": "A 卷 · 易错命令",
+    "number": 5,
+    "question": "PC 所在网段为 192.168.10.0/24，AR2 接 PC 的接口为 192.168.10.254，远端 DHCP 服务器为 192.168.30.2。这个地址池的 gateway-list 应填什么？",
+    "options": [
+      {
+        "key": "A",
+        "text": "192.168.30.2"
+      },
+      {
+        "key": "B",
+        "text": "192.168.10.254"
+      },
+      {
+        "key": "C",
+        "text": "192.168.10.0"
+      },
+      {
+        "key": "D",
+        "text": "192.168.10.255"
+      }
+    ],
+    "answer": [
+      "B"
+    ],
+    "explanation": "下发给 PC 的网关是它出本网段的第一跳。远端服务器地址填在中继的 dhcp relay server-ip 后面。",
+    "source": "实验 7",
+    "answerSource": "模拟 A 卷 · 第5题 · 实验 7"
+  },
+  {
+    "id": 62006,
+    "type": "single",
+    "topic": "A 卷 · 易错命令",
+    "number": 6,
+    "question": "出口接口上配置 nat outbound 2000，没有跟 address-group。按实验，这时私网流量借用哪个公网地址？",
+    "options": [
+      {
+        "key": "A",
+        "text": "ACL 2000 的第一个源地址"
+      },
+      {
+        "key": "B",
+        "text": "地址池 2000 的首地址"
+      },
+      {
+        "key": "C",
+        "text": "出口接口自身的 IPv4 地址"
+      },
+      {
+        "key": "D",
+        "text": "默认路由的下一跳地址"
+      }
+    ],
+    "answer": [
+      "C"
+    ],
+    "explanation": "这是 Easy IP。2000 是筛选待转换流量的 ACL 编号，省略地址池时复用出接口地址。",
+    "source": "实验 4",
+    "answerSource": "模拟 A 卷 · 第6题 · 实验 4"
+  },
+  {
+    "id": 62007,
+    "type": "single",
+    "topic": "A 卷 · 易错命令",
+    "number": 7,
+    "question": "R3 校验 R2 的身份，采用单向 CHAP。R2 已配置口令，还要在串口下用哪条命令声明自己发送的用户名？",
+    "options": [
+      {
+        "key": "A",
+        "text": "ppp chap user branch"
+      },
+      {
+        "key": "B",
+        "text": "ppp authentication-mode chap"
+      },
+      {
+        "key": "C",
+        "text": "local-user branch service-type ppp"
+      },
+      {
+        "key": "D",
+        "text": "authentication-mode aaa"
+      }
+    ],
+    "answer": [
+      "A"
+    ],
+    "explanation": "R2 是被认证方，向对端报自己的名字。R3 才负责开启 CHAP 校验并在 AAA 中准备相应账号。",
+    "source": "实验 8",
+    "answerSource": "模拟 A 卷 · 第7题 · 实验 8"
+  },
+  {
+    "id": 62008,
+    "type": "single",
+    "topic": "A 卷 · 易错命令",
+    "number": 8,
+    "question": "R1 的串口配置了 ppp authentication-mode pap，由 R2 向 R1 提交用户名和密码。R2 应采用哪种写法？",
+    "options": [
+      {
+        "key": "A",
+        "text": "ppp chap user branch"
+      },
+      {
+        "key": "B",
+        "text": "ppp authentication-mode pap"
+      },
+      {
+        "key": "C",
+        "text": "ppp pap local-user branch password cipher …"
+      },
+      {
+        "key": "D",
+        "text": "local-user branch service-type telnet"
+      }
+    ],
+    "answer": [
+      "C"
+    ],
+    "explanation": "PAP 被认证方把用户名和口令写在一条命令里。cipher 指配置中的口令表示方式，PAP 在线路上仍明文传递口令。",
+    "source": "实验 8",
+    "answerSource": "模拟 A 卷 · 第8题 · 实验 8"
+  },
+  {
+    "id": 62009,
+    "type": "single",
+    "topic": "A 卷 · 易错命令",
+    "number": 9,
+    "question": "Eth-Trunk 配置 max active-linknumber 2 和 least active-linknumber 2。三条成员链路中，两条故障后只有一条可用，聚合口会怎样？",
+    "options": [
+      {
+        "key": "A",
+        "text": "仍为 Up，带宽降至单链路"
+      },
+      {
+        "key": "B",
+        "text": "自动改为手工模式"
+      },
+      {
+        "key": "C",
+        "text": "取消最大活动数限制"
+      },
+      {
+        "key": "D",
+        "text": "因低于活动下限而 Down"
+      }
+    ],
+    "answer": [
+      "D"
+    ],
+    "explanation": "max 管最多用几条，least 管至少要几条才工作。这里只剩 1 条，达不到 2 条下限。",
+    "source": "实验 1",
+    "answerSource": "模拟 A 卷 · 第9题 · 实验 1"
+  },
+  {
+    "id": 62010,
+    "type": "single",
+    "topic": "A 卷 · 易错命令",
+    "number": 10,
+    "question": "R1 已在系统视图创建 OSPFv3 进程 1 并设置 Router ID。要让 GE0/0/0 加入区域 0，应该在哪里执行哪条命令？",
+    "options": [
+      {
+        "key": "A",
+        "text": "OSPFv3 视图执行 network 2001:db8:: 64"
+      },
+      {
+        "key": "B",
+        "text": "GE0/0/0 视图执行 ospfv3 1 area 0"
+      },
+      {
+        "key": "C",
+        "text": "系统视图执行 ipv6 route-static :: 0 …"
+      },
+      {
+        "key": "D",
+        "text": "GE0/0/0 视图执行 ospf 1 area 0"
+      }
+    ],
+    "answer": [
+      "B"
+    ],
+    "explanation": "OSPFv3 在接口上绑定进程和区域。ospf 与 ospfv3 要分清，静态路由也不会建立邻居。",
+    "source": "实验 16",
+    "answerSource": "模拟 A 卷 · 第10题 · 实验 16"
+  },
+  {
+    "id": 62011,
+    "type": "multiple",
+    "topic": "A 卷 · 易错命令",
+    "number": 11,
+    "question": "PC1 在 VLAN 10，PC2 在 VLAN 20，经 R1 单臂路由互通。只考虑从 PC1 到 PC2 的请求，在 R1 上哪些位置能看到这个方向的包？",
+    "options": [
+      {
+        "key": "A",
+        "text": "VLAN 10 子接口 inbound"
+      },
+      {
+        "key": "B",
+        "text": "VLAN 10 子接口 outbound"
+      },
+      {
+        "key": "C",
+        "text": "VLAN 20 子接口 inbound"
+      },
+      {
+        "key": "D",
+        "text": "VLAN 20 子接口 outbound"
+      }
+    ],
+    "answer": [
+      "A",
+      "D"
+    ],
+    "explanation": "请求从源 VLAN 进入路由器，再从目的 VLAN 离开。回包的两个方向正好相反。",
+    "source": "实验 2（3）",
+    "answerSource": "模拟 A 卷 · 第11题 · 实验 2（3）"
+  },
+  {
+    "id": 62012,
+    "type": "multiple",
+    "topic": "A 卷 · 易错命令",
+    "number": 12,
+    "question": "按本地 AAA 登录实验，以下哪些说法正确？",
+    "options": [
+      {
+        "key": "A",
+        "text": "user-interface vty 0 4 选中了 5 条虚拟终端线路"
+      },
+      {
+        "key": "B",
+        "text": "authentication-mode aaa 配在 VTY 视图"
+      },
+      {
+        "key": "C",
+        "text": "local-user … privilege level 3 设置用户权限等级"
+      },
+      {
+        "key": "D",
+        "text": "local-user … service-type ppp 就能授予 Telnet 登录权限"
+      }
+    ],
+    "answer": [
+      "A",
+      "B",
+      "C"
+    ],
+    "explanation": "0 到 4 包含两端共 5 条。服务类型要和接入方式对应，Telnet 用户应有 telnet 权限。",
+    "source": "实验 3",
+    "answerSource": "模拟 A 卷 · 第12题 · 实验 3"
+  },
+  {
+    "id": 62013,
+    "type": "multiple",
+    "topic": "A 卷 · 易错命令",
+    "number": 13,
+    "question": "AR2 是客户端网关，远端服务器地址为 192.168.30.2。已全局启用 DHCP，按实验还应在 AR2 面向客户端的接口下配置哪些命令？",
+    "options": [
+      {
+        "key": "A",
+        "text": "dhcp select global"
+      },
+      {
+        "key": "B",
+        "text": "dhcp select relay"
+      },
+      {
+        "key": "C",
+        "text": "dhcp relay server-ip 192.168.30.2"
+      },
+      {
+        "key": "D",
+        "text": "dhcp select interface"
+      }
+    ],
+    "answer": [
+      "B",
+      "C"
+    ],
+    "explanation": "先选 relay，再写转发目标。global 和 interface 都让本机使用地址池分配地址。",
+    "source": "实验 7",
+    "answerSource": "模拟 A 卷 · 第13题 · 实验 7"
+  },
+  {
+    "id": 62014,
+    "type": "multiple",
+    "topic": "A 卷 · 易错命令",
+    "number": 14,
+    "question": "配置 nat address-group 1 122.1.2.3 122.1.2.5，再在出口配置 nat outbound 2000 address-group 1 no-pat。哪些理解正确？",
+    "options": [
+      {
+        "key": "A",
+        "text": "1 是地址池编号"
+      },
+      {
+        "key": "B",
+        "text": "池中共有 3 个公网地址"
+      },
+      {
+        "key": "C",
+        "text": "2000 是 ACL 编号"
+      },
+      {
+        "key": "D",
+        "text": "no-pat 允许多个内网地址同时靠不同端口复用一个公网地址"
+      }
+    ],
+    "answer": [
+      "A",
+      "B",
+      "C"
+    ],
+    "explanation": "起止地址都计入，共 .3、.4、.5 三个地址。no-pat 不做端口复用，同时只能一对一占用池中地址。",
+    "source": "实验 4",
+    "answerSource": "模拟 A 卷 · 第14题 · 实验 4"
+  },
+  {
+    "id": 62015,
+    "type": "multiple",
+    "topic": "A 卷 · 易错命令",
+    "number": 15,
+    "question": "关于 PPP 建链与认证，哪些说法正确？",
+    "options": [
+      {
+        "key": "A",
+        "text": "LCP 先协商链路参数"
+      },
+      {
+        "key": "B",
+        "text": "认证阶段必须执行，不能跳过"
+      },
+      {
+        "key": "C",
+        "text": "使用 CHAP 时不直接传送明文口令"
+      },
+      {
+        "key": "D",
+        "text": "IPCP 用于协商 IPv4 相关参数"
+      }
+    ],
+    "answer": [
+      "A",
+      "C",
+      "D"
+    ],
+    "explanation": "顺序是 LCP、可选认证、NCP。IPCP 属于 NCP，负责 IPv4 参数。CHAP 走挑战与响应。",
+    "source": "广域网技术 · 第 12 页、实验 8",
+    "answerSource": "模拟 A 卷 · 第15题 · 广域网技术 · 第 12 页、实验 8"
+  },
+  {
+    "id": 62016,
+    "type": "single",
+    "topic": "B 卷 · 课件重点",
+    "number": 1,
+    "question": "要匹配 192.168.1.0/24 内最后一段为奇数的地址，应使用哪个“地址 + 通配符”？",
+    "options": [
+      {
+        "key": "A",
+        "text": "192.168.1.0 0.0.0.254"
+      },
+      {
+        "key": "B",
+        "text": "192.168.1.1 0.0.0.255"
+      },
+      {
+        "key": "C",
+        "text": "192.168.1.1 0.0.0.1"
+      },
+      {
+        "key": "D",
+        "text": "192.168.1.1 0.0.0.254"
+      }
+    ],
+    "answer": [
+      "D"
+    ],
+    "explanation": "254 的二进制是 11111110。通配符 0 表示必须相同，因此只锁定末位为 1，得到奇数。",
+    "source": "ACL 原理与配置 · 第 11 页",
+    "answerSource": "模拟 B 卷 · 第1题 · ACL 原理与配置 · 第 11 页"
+  },
+  {
+    "id": 62017,
+    "type": "single",
+    "topic": "B 卷 · 课件重点",
+    "number": 2,
+    "question": "DHCP 租期为 8 小时。客户端首次续租没有收到回复。默认计时下，它在租期开始后多久进入重绑定，发送什么报文？",
+    "options": [
+      {
+        "key": "A",
+        "text": "第 4 小时广播 Discover"
+      },
+      {
+        "key": "B",
+        "text": "第 7 小时广播 Request"
+      },
+      {
+        "key": "C",
+        "text": "第 7 小时单播 Release"
+      },
+      {
+        "key": "D",
+        "text": "第 8 小时单播 Offer"
+      }
+    ],
+    "answer": [
+      "B"
+    ],
+    "explanation": "重绑定是 8 × 87.5% = 7 小时，此时广播请求其他服务器响应。第 4 小时先向原服务器单播续租。",
+    "source": "网络服务与应用 · 第 29 页",
+    "answerSource": "模拟 B 卷 · 第2题 · 网络服务与应用 · 第 29 页"
+  },
+  {
+    "id": 62018,
+    "type": "single",
+    "topic": "B 卷 · 课件重点",
+    "number": 3,
+    "question": "在 FTP 客户端要把本地配置文件备份到服务器，已切到 binary 模式。用哪个命令？",
+    "options": [
+      {
+        "key": "A",
+        "text": "put"
+      },
+      {
+        "key": "B",
+        "text": "get"
+      },
+      {
+        "key": "C",
+        "text": "dir"
+      },
+      {
+        "key": "D",
+        "text": "lcd"
+      }
+    ],
+    "answer": [
+      "A"
+    ],
+    "explanation": "站在客户端看，put 是上传，get 是下载。binary 只决定传输模式。",
+    "source": "实验 5",
+    "answerSource": "模拟 B 卷 · 第3题 · 实验 5"
+  },
+  {
+    "id": 62019,
+    "type": "single",
+    "topic": "B 卷 · 课件重点",
+    "number": 4,
+    "question": "PPPoE 客户端发出 PADI 后，两台接入服务器均愿意提供服务。每台服务器紧接着发什么帧？",
+    "options": [
+      {
+        "key": "A",
+        "text": "广播 PADR"
+      },
+      {
+        "key": "B",
+        "text": "广播 PADO"
+      },
+      {
+        "key": "C",
+        "text": "单播 PADO 给客户端"
+      },
+      {
+        "key": "D",
+        "text": "单播 PADS 给另一台服务器"
+      }
+    ],
+    "answer": [
+      "C"
+    ],
+    "explanation": "PADI 广播找服务器，PADO 单播回应，客户端再用 PADR 选择服务器，最后由 PADS 确认会话。",
+    "source": "广域网技术 · 第 33 页",
+    "answerSource": "模拟 B 卷 · 第4题 · 广域网技术 · 第 33 页"
+  },
+  {
+    "id": 62020,
+    "type": "single",
+    "topic": "B 卷 · 课件重点",
+    "number": 5,
+    "question": "SNMPv1 中，交换机接口突然 Down，Agent 无需等待网管轮询就能主动发出哪种报文？",
+    "options": [
+      {
+        "key": "A",
+        "text": "GetNext"
+      },
+      {
+        "key": "B",
+        "text": "Response"
+      },
+      {
+        "key": "C",
+        "text": "Set"
+      },
+      {
+        "key": "D",
+        "text": "Trap"
+      }
+    ],
+    "answer": [
+      "D"
+    ],
+    "explanation": "Trap 是设备主动告警。Response 是回答请求，GetNext 和 Set 都由管理端发起。",
+    "source": "网络管理与运维 · 第 34 页",
+    "answerSource": "模拟 B 卷 · 第5题 · 网络管理与运维 · 第 34 页"
+  },
+  {
+    "id": 62021,
+    "type": "single",
+    "topic": "B 卷 · 课件重点",
+    "number": 6,
+    "question": "按实验的 Python 3.11 脚本，想等到设备输出 Password: 再发送密码，最长等 5 秒。应调用哪个方法？",
+    "options": [
+      {
+        "key": "A",
+        "text": "tn.read_all()"
+      },
+      {
+        "key": "B",
+        "text": "tn.read_until(b'Password:', 5)"
+      },
+      {
+        "key": "C",
+        "text": "tn.write(b'Password:')"
+      },
+      {
+        "key": "D",
+        "text": "tn.close()"
+      }
+    ],
+    "answer": [
+      "B"
+    ],
+    "explanation": "read_until 等指定字节串或超时。超时可能只读到部分内容，实际脚本还要检查返回值。",
+    "source": "网络编程与自动化 · 第 24 页、实验 11",
+    "answerSource": "模拟 B 卷 · 第6题 · 网络编程与自动化 · 第 24 页、实验 11"
+  },
+  {
+    "id": 62022,
+    "type": "single",
+    "topic": "B 卷 · 课件重点",
+    "number": 7,
+    "question": "三层旁挂组网中，AP 与 AC 隔着路由器。AP 地址池中的 option 43 sub-option 2 ip-address 10.10.10.10 有什么作用？",
+    "options": [
+      {
+        "key": "A",
+        "text": "指定无线用户的默认网关"
+      },
+      {
+        "key": "B",
+        "text": "给 AP 固定分配 10.10.10.10"
+      },
+      {
+        "key": "C",
+        "text": "把 AC 地址告知 AP，帮助它发现 AC"
+      },
+      {
+        "key": "D",
+        "text": "配置无线业务的 DNS 地址"
+      }
+    ],
+    "answer": [
+      "C"
+    ],
+    "explanation": "跨网段时本地广播无法直接找到远端 AC，实验通过 DHCP Option 43 告诉 AP 去哪里建立 CAPWAP 连接。",
+    "source": "实验 14",
+    "answerSource": "模拟 B 卷 · 第7题 · 实验 14"
+  },
+  {
+    "id": 62023,
+    "type": "single",
+    "topic": "B 卷 · 课件重点",
+    "number": 8,
+    "question": "将 2001:0db8:0000:0000:0000:00ab:0000:0001 按最长连续零段压缩，结果是什么？",
+    "options": [
+      {
+        "key": "A",
+        "text": "2001:db8::ab:0:1"
+      },
+      {
+        "key": "B",
+        "text": "2001:db8::ab::1"
+      },
+      {
+        "key": "C",
+        "text": "2001:db8:ab::1"
+      },
+      {
+        "key": "D",
+        "text": "2001:db8::ab:1"
+      }
+    ],
+    "answer": [
+      "A"
+    ],
+    "explanation": "第 3 至第 5 组一起压成双冒号。ab 后还有一组 0，不能丢。一个地址中双冒号最多出现一次。",
+    "source": "实验 15",
+    "answerSource": "模拟 B 卷 · 第8题 · 实验 15"
+  },
+  {
+    "id": 62024,
+    "type": "single",
+    "topic": "B 卷 · 课件重点",
+    "number": 9,
+    "question": "二层旁挂实验采用隧道转发，管理 VLAN 为 100，业务 VLAN 为 101。STA 正常接入后应从哪个网段取地址？",
+    "options": [
+      {
+        "key": "A",
+        "text": "AC 所在的管理网段 10.23.100.0/24"
+      },
+      {
+        "key": "B",
+        "text": "AP 的链路本地网段 169.254.0.0/16"
+      },
+      {
+        "key": "C",
+        "text": "两个 VLAN 随机选择"
+      },
+      {
+        "key": "D",
+        "text": "业务网段 10.23.101.0/24"
+      }
+    ],
+    "answer": [
+      "D"
+    ],
+    "explanation": "AP 自己取管理地址，STA 取业务地址。隧道转发只改变数据路径，不会把用户变成管理设备。",
+    "source": "实验 13",
+    "answerSource": "模拟 B 卷 · 第9题 · 实验 13"
+  },
+  {
+    "id": 62025,
+    "type": "single",
+    "topic": "B 卷 · 课件重点",
+    "number": 10,
+    "question": "PPP 对端能识别某个 LCP 选项，但不接受它的参数值，想建议改成另一个值，应回复什么？",
+    "options": [
+      {
+        "key": "A",
+        "text": "Configure-Ack"
+      },
+      {
+        "key": "B",
+        "text": "Configure-Reject"
+      },
+      {
+        "key": "C",
+        "text": "Configure-Nak"
+      },
+      {
+        "key": "D",
+        "text": "Terminate-Ack"
+      }
+    ],
+    "answer": [
+      "C"
+    ],
+    "explanation": "值不合适回 Nak，让对方改值。选项本身不识别或不接受才回 Reject，要求删掉该项。",
+    "source": "广域网技术 · 第 16、17 页",
+    "answerSource": "模拟 B 卷 · 第10题 · 广域网技术 · 第 16、17 页"
+  },
+  {
+    "id": 62026,
+    "type": "multiple",
+    "topic": "B 卷 · 课件重点",
+    "number": 11,
+    "question": "以下默认端口和传输层协议的搭配，哪些正确？",
+    "options": [
+      {
+        "key": "A",
+        "text": "FTP 控制连接用 TCP 21"
+      },
+      {
+        "key": "B",
+        "text": "TFTP 初始请求发往 UDP 69"
+      },
+      {
+        "key": "C",
+        "text": "Telnet 默认用 TCP 23"
+      },
+      {
+        "key": "D",
+        "text": "DHCPv4 客户端监听 TCP 68"
+      }
+    ],
+    "answer": [
+      "A",
+      "B",
+      "C"
+    ],
+    "explanation": "FTP 控制用 TCP 21，TFTP 初始请求用 UDP 69，Telnet 用 TCP 23。DHCPv4 用 UDP，服务器 67、客户端 68。",
+    "source": "网络服务与应用、设备登录管理、实验 5",
+    "answerSource": "模拟 B 卷 · 第11题 · 网络服务与应用、设备登录管理、实验 5"
+  },
+  {
+    "id": 62027,
+    "type": "multiple",
+    "topic": "B 卷 · 课件重点",
+    "number": 12,
+    "question": "关于 SNMP 的角色和操作，哪些说法正确？",
+    "options": [
+      {
+        "key": "A",
+        "text": "NMS 运行管理进程"
+      },
+      {
+        "key": "B",
+        "text": "MIB 负责在链路上转发业务数据"
+      },
+      {
+        "key": "C",
+        "text": "GetBulk 适合批量获取管理信息"
+      },
+      {
+        "key": "D",
+        "text": "Inform 可由接收端返回确认"
+      }
+    ],
+    "answer": [
+      "A",
+      "C",
+      "D"
+    ],
+    "explanation": "NMS 是管理站，Agent 在被管设备上，MIB 描述可管理的对象。v2c 支持 GetBulk 和可确认的 Inform。",
+    "source": "网络管理与运维 · 第 12、17 页",
+    "answerSource": "模拟 B 卷 · 第12题 · 网络管理与运维 · 第 12、17 页"
+  },
+  {
+    "id": 62028,
+    "type": "multiple",
+    "topic": "B 卷 · 课件重点",
+    "number": 13,
+    "question": "按实验使用的 Python 3.11 telnetlib，哪些说法正确？",
+    "options": [
+      {
+        "key": "A",
+        "text": "tn.write('vlan 10') 可直接写入普通 str"
+      },
+      {
+        "key": "B",
+        "text": "tn.write(b'vlan 10\\n') 可发出带换行的命令"
+      },
+      {
+        "key": "C",
+        "text": "tn.read_all() 可能一直等到对方关闭连接"
+      },
+      {
+        "key": "D",
+        "text": "tn.close() 用于关闭连接"
+      }
+    ],
+    "answer": [
+      "B",
+      "C",
+      "D"
+    ],
+    "explanation": "write 接收字节串，字符串可先 encode。命令末尾需要换行。read_all 会等到 EOF，等提示符通常用 read_until。",
+    "source": "网络编程与自动化 · 第 24、29 页",
+    "answerSource": "模拟 B 卷 · 第13题 · 网络编程与自动化 · 第 24、29 页"
+  },
+  {
+    "id": 62029,
+    "type": "multiple",
+    "topic": "B 卷 · 课件重点",
+    "number": 14,
+    "question": "按 WLAN 课件，FIT AP 可以通过哪些方式发现 AC？",
+    "options": [
+      {
+        "key": "A",
+        "text": "静态配置 AC 地址"
+      },
+      {
+        "key": "B",
+        "text": "利用 DHCP 下发 AC 信息"
+      },
+      {
+        "key": "C",
+        "text": "使用 FTP 动态发现"
+      },
+      {
+        "key": "D",
+        "text": "利用 DNS 解析发现"
+      }
+    ],
+    "answer": [
+      "A",
+      "B",
+      "D"
+    ],
+    "explanation": "记静态、DHCP、DNS。FTP 负责传文件，不能替代 AC 发现流程。",
+    "source": "WLAN 概述 · 第 78 页",
+    "answerSource": "模拟 B 卷 · 第14题 · WLAN 概述 · 第 78 页"
+  },
+  {
+    "id": 62030,
+    "type": "multiple",
+    "topic": "B 卷 · 课件重点",
+    "number": 15,
+    "question": "下列 IPv6 地址与用途的对应关系，哪些正确？",
+    "options": [
+      {
+        "key": "A",
+        "text": "::1 是环回地址"
+      },
+      {
+        "key": "B",
+        "text": "FE80::1 是全球单播地址"
+      },
+      {
+        "key": "C",
+        "text": "FF02::1 是链路范围的所有节点组播地址"
+      },
+      {
+        "key": "D",
+        "text": ":: 是未指定地址"
+      }
+    ],
+    "answer": [
+      "A",
+      "C",
+      "D"
+    ],
+    "explanation": "FE80::/10 是链路本地单播前缀。FF 表示组播，::1 和 :: 分别对应环回与未指定地址。",
+    "source": "IPv6 协议、实验 15 和 16",
+    "answerSource": "模拟 B 卷 · 第15题 · IPv6 协议、实验 15 和 16"
+  },
+  {
+    "id": 62031,
+    "type": "single",
+    "topic": "C 卷 · 实验应用",
+    "number": 1,
+    "question": "S1 是 LACP 主动端。G0/0/10、11、12 的端口优先级依次为 40000、32768、32768。最多两条活动链路，初次选举时哪条备用？",
+    "options": [
+      {
+        "key": "A",
+        "text": "G0/0/12"
+      },
+      {
+        "key": "B",
+        "text": "G0/0/10"
+      },
+      {
+        "key": "C",
+        "text": "G0/0/11"
+      },
+      {
+        "key": "D",
+        "text": "三条都转发"
+      }
+    ],
+    "answer": [
+      "B"
+    ],
+    "explanation": "先在主动端比端口优先级，数值小的优先。11 和 12 先占满两个名额，10 备用。",
+    "source": "实验 1",
+    "answerSource": "模拟 C 卷 · 第1题 · 实验 1"
+  },
+  {
+    "id": 62032,
+    "type": "single",
+    "topic": "C 卷 · 实验应用",
+    "number": 2,
+    "question": "按默认规则编号顺序匹配，ACL 2000 中有如下两条规则。源 10.0.1.9 的包会怎样？\nrule 20 deny source 10.0.1.0 0.0.0.255\nrule 5 permit source 10.0.1.9 0",
+    "options": [
+      {
+        "key": "A",
+        "text": "先命中 rule 5，放行"
+      },
+      {
+        "key": "B",
+        "text": "先命中 rule 20，拒绝"
+      },
+      {
+        "key": "C",
+        "text": "两条都执行，以最后一条为准"
+      },
+      {
+        "key": "D",
+        "text": "因两条规则冲突，ACL 不生效"
+      }
+    ],
+    "answer": [
+      "A"
+    ],
+    "explanation": "先看规则号，再看匹配条件。5 小于 20，且 0 要求源地址精确相同，命中就停止。",
+    "source": "实验 2（1）",
+    "answerSource": "模拟 C 卷 · 第2题 · 实验 2（1）"
+  },
+  {
+    "id": 62033,
+    "type": "single",
+    "topic": "C 卷 · 实验应用",
+    "number": 3,
+    "question": "PC1 的地址为 192.168.1.10/24，接入 VLAN 10。R1 对应的子接口地址是 192.168.1.1/24，另一子接口是 192.168.2.1/24。PC1 要访问远端服务器，默认网关应填什么？",
+    "options": [
+      {
+        "key": "A",
+        "text": "192.168.2.1"
+      },
+      {
+        "key": "B",
+        "text": "服务器的 IP"
+      },
+      {
+        "key": "C",
+        "text": "192.168.1.1"
+      },
+      {
+        "key": "D",
+        "text": "192.168.1.0"
+      }
+    ],
+    "answer": [
+      "C"
+    ],
+    "explanation": "先找与 PC 同一 VLAN、同一网段的三层接口。二层接入交换机转发帧，不承担本题的网关功能。",
+    "source": "实验 2（3）",
+    "answerSource": "模拟 C 卷 · 第3题 · 实验 2（3）"
+  },
+  {
+    "id": 62034,
+    "type": "single",
+    "topic": "C 卷 · 实验应用",
+    "number": 4,
+    "question": "仅需让公网用户通过 122.1.2.100 的 TCP 80 访问内网 Web 服务器，其他端口不发布。哪种配置最直接？",
+    "options": [
+      {
+        "key": "A",
+        "text": "出口 Easy IP"
+      },
+      {
+        "key": "B",
+        "text": "动态 NAT 加 no-pat"
+      },
+      {
+        "key": "C",
+        "text": "为内网主机添加缺省路由"
+      },
+      {
+        "key": "D",
+        "text": "NAT Server 指定公网和内网的 TCP 端口映射"
+      }
+    ],
+    "answer": [
+      "D"
+    ],
+    "explanation": "题眼是“外部主动访问指定服务”。用 NAT Server 将公网地址和端口映射到内网服务器的地址和端口。",
+    "source": "实验 4",
+    "answerSource": "模拟 C 卷 · 第4题 · 实验 4"
+  },
+  {
+    "id": 62035,
+    "type": "single",
+    "topic": "C 卷 · 实验应用",
+    "number": 5,
+    "question": "已将备份配置恢复到路由器 flash:/backup.cfg。要明确指定下次启动加载该文件，使用哪条命令？",
+    "options": [
+      {
+        "key": "A",
+        "text": "display startup"
+      },
+      {
+        "key": "B",
+        "text": "startup saved-configuration flash:/backup.cfg"
+      },
+      {
+        "key": "C",
+        "text": "dir flash:/"
+      },
+      {
+        "key": "D",
+        "text": "reset saved-configuration"
+      }
+    ],
+    "answer": [
+      "B"
+    ],
+    "explanation": "startup saved-configuration 指定下次启动文件。display startup 只查看，dir 只列文件，reset 会清除已保存的启动配置。",
+    "source": "实验 5",
+    "answerSource": "模拟 C 卷 · 第5题 · 实验 5"
+  },
+  {
+    "id": 62036,
+    "type": "single",
+    "topic": "C 卷 · 实验应用",
+    "number": 6,
+    "question": "已经在全局地址池视图配好 network、gateway-list 和 dns-list。要让直连用户接口使用这个全局池，接口下还需哪条命令？",
+    "options": [
+      {
+        "key": "A",
+        "text": "dhcp select global"
+      },
+      {
+        "key": "B",
+        "text": "dhcp select interface"
+      },
+      {
+        "key": "C",
+        "text": "dhcp select relay"
+      },
+      {
+        "key": "D",
+        "text": "dhcp server dns-list 10.0.0.1"
+      }
+    ],
+    "answer": [
+      "A"
+    ],
+    "explanation": "全局池用 global，接口自身建池用 interface，替远端服务器转发用 relay。",
+    "source": "实验 6",
+    "answerSource": "模拟 C 卷 · 第6题 · 实验 6"
+  },
+  {
+    "id": 62037,
+    "type": "single",
+    "topic": "C 卷 · 实验应用",
+    "number": 7,
+    "question": "PPPoE 客户端拨号成功后，需要由运营商协商分配 IPv4 地址。应在 Dialer 接口下配置哪条命令？",
+    "options": [
+      {
+        "key": "A",
+        "text": "dhcp select interface"
+      },
+      {
+        "key": "B",
+        "text": "pppoe-server bind virtual-template 1"
+      },
+      {
+        "key": "C",
+        "text": "ip address ppp-negotiate"
+      },
+      {
+        "key": "D",
+        "text": "ip address dhcp-alloc"
+      }
+    ],
+    "answer": [
+      "C"
+    ],
+    "explanation": "拨号接口通过 PPP 的 IPCP 协商地址。dhcp-alloc 是 DHCP 客户端取地址，两者过程不同。",
+    "source": "实验 9",
+    "answerSource": "模拟 C 卷 · 第7题 · 实验 9"
+  },
+  {
+    "id": 62038,
+    "type": "single",
+    "topic": "C 卷 · 实验应用",
+    "number": 8,
+    "question": "网管站可以读取 SNMPv2c 指定 MIB 子树，但用同一团体名执行 Set 时被拒。已知目标对象可写，哪项配置最能解释现象？",
+    "options": [
+      {
+        "key": "A",
+        "text": "目标设备未启动 SNMP"
+      },
+      {
+        "key": "B",
+        "text": "网管站和设备完全不通"
+      },
+      {
+        "key": "C",
+        "text": "未开启接口 Down 告警"
+      },
+      {
+        "key": "D",
+        "text": "该团体名只有 read 权限"
+      }
+    ],
+    "answer": [
+      "D"
+    ],
+    "explanation": "能读说明基本交互已通。团体名的读写权限和 MIB 视图限制管理操作，Trap 开关管告警。",
+    "source": "实验 10（1）",
+    "answerSource": "模拟 C 卷 · 第8题 · 实验 10（1）"
+  },
+  {
+    "id": 62039,
+    "type": "single",
+    "topic": "C 卷 · 实验应用",
+    "number": 9,
+    "question": "Python 脚本执行 display 命令后输出停在 More 提示处。实验中用哪条命令在当前会话临时取消分页？",
+    "options": [
+      {
+        "key": "A",
+        "text": "screen-length 0 temporary"
+      },
+      {
+        "key": "B",
+        "text": "display current-configuration"
+      },
+      {
+        "key": "C",
+        "text": "user-interface vty 0 4"
+      },
+      {
+        "key": "D",
+        "text": "undo terminal monitor"
+      }
+    ],
+    "answer": [
+      "A"
+    ],
+    "explanation": "分页会等人工继续，脚本便等不到预期提示符。screen-length 0 temporary 对本次会话关闭分页。",
+    "source": "实验 11",
+    "answerSource": "模拟 C 卷 · 第9题 · 实验 11"
+  },
+  {
+    "id": 62040,
+    "type": "single",
+    "topic": "C 卷 · 实验应用",
+    "number": 10,
+    "question": "R1 与下一跳 R2 直连，R2 的接口地址是 2002::2/64。要去 R2 后面的整个 2005::/64 网络，R1 的静态路由应写成哪一条？",
+    "options": [
+      {
+        "key": "A",
+        "text": "ipv6 route-static 2002:: 64 2005::1"
+      },
+      {
+        "key": "B",
+        "text": "ipv6 route-static 2005:: 64 2002::2"
+      },
+      {
+        "key": "C",
+        "text": "ipv6 route-static 2005:: 128 2002::2"
+      },
+      {
+        "key": "D",
+        "text": "ipv6 route-static :: 0 2005::1"
+      }
+    ],
+    "answer": [
+      "B"
+    ],
+    "explanation": "先写目标前缀和长度，再写相邻路由器的地址。/128 只匹配一个地址，不能覆盖整个 /64。",
+    "source": "实验 15",
+    "answerSource": "模拟 C 卷 · 第10题 · 实验 15"
+  },
+  {
+    "id": 62041,
+    "type": "multiple",
+    "topic": "C 卷 · 实验应用",
+    "number": 11,
+    "question": "关于实验中 PPPoE 服务端和客户端的分工，哪些正确？",
+    "options": [
+      {
+        "key": "A",
+        "text": "服务端用 Virtual-Template 提供 PPP 参数"
+      },
+      {
+        "key": "B",
+        "text": "客户端在物理口绑定拨号 bundle"
+      },
+      {
+        "key": "C",
+        "text": "服务端物理口执行 pppoe-server bind virtual-template 1"
+      },
+      {
+        "key": "D",
+        "text": "客户端必须在物理口上静态配置运营商分配的公网地址才能发 PADI"
+      }
+    ],
+    "answer": [
+      "A",
+      "B",
+      "C"
+    ],
+    "explanation": "发现阶段靠以太网帧完成，不要求客户端先有公网地址。服务端挂模板，客户端用 Dialer，之后才协商 IP。",
+    "source": "实验 9",
+    "answerSource": "模拟 C 卷 · 第11题 · 实验 9"
+  },
+  {
+    "id": 62042,
+    "type": "multiple",
+    "topic": "C 卷 · 实验应用",
+    "number": 12,
+    "question": "对比直接转发和隧道转发，哪些判断正确？",
+    "options": [
+      {
+        "key": "A",
+        "text": "直接转发时 AP 无需同 AC 建立管理连接"
+      },
+      {
+        "key": "B",
+        "text": "隧道转发时用户数据先沿 CAPWAP 到 AC"
+      },
+      {
+        "key": "C",
+        "text": "直接转发时用户数据可由 AP 本地转入有线网络"
+      },
+      {
+        "key": "D",
+        "text": "旁挂 AC 就一定只能用隧道转发"
+      }
+    ],
+    "answer": [
+      "B",
+      "C"
+    ],
+    "explanation": "直连或旁挂描述 AC 接在哪里。直接或隧道描述用户数据怎么走。FIT AP 在两种转发模式下都需要管理连接。",
+    "source": "实验 12、13、14",
+    "answerSource": "模拟 C 卷 · 第12题 · 实验 12、13、14"
+  },
+  {
+    "id": 62043,
+    "type": "multiple",
+    "topic": "C 卷 · 实验应用",
+    "number": 13,
+    "question": "按实验里的 WLAN 模板配置，哪些对应关系正确？",
+    "options": [
+      {
+        "key": "A",
+        "text": "SSID 模板设置用户能看到的无线网络名称"
+      },
+      {
+        "key": "B",
+        "text": "安全模板配置无线接入的认证和加密参数"
+      },
+      {
+        "key": "C",
+        "text": "VAP 模板能关联 SSID 模板和安全模板"
+      },
+      {
+        "key": "D",
+        "text": "管理 VLAN 的唯一用途是给无线终端分配业务地址"
+      }
+    ],
+    "answer": [
+      "A",
+      "B",
+      "C"
+    ],
+    "explanation": "SSID 管名字，安全模板管认证和加密，VAP 把它们和业务 VLAN、转发模式组织起来。管理 VLAN 用于 AP 管理。",
+    "source": "实验 12、13",
+    "answerSource": "模拟 C 卷 · 第13题 · 实验 12、13"
+  },
+  {
+    "id": 62044,
+    "type": "multiple",
+    "topic": "C 卷 · 实验应用",
+    "number": 14,
+    "question": "在本次华为 OSPFv3 实验中，以下哪些现象或命令正确？",
+    "options": [
+      {
+        "key": "A",
+        "text": "Router ID 可写成 1.1.1.1"
+      },
+      {
+        "key": "B",
+        "text": "必须把 Router ID 写成完整的 128 位 IPv6 地址"
+      },
+      {
+        "key": "C",
+        "text": "IPv6 路由表中可能出现 FE80 开头的下一跳"
+      },
+      {
+        "key": "D",
+        "text": "可用 display ospfv3 peer 查看邻居"
+      }
+    ],
+    "answer": [
+      "A",
+      "C",
+      "D"
+    ],
+    "explanation": "OSPFv3 的 Router ID 仍是 32 位。直连邻居可使用链路本地地址作为下一跳，查看邻居时注意命令里的 v3。",
+    "source": "实验 16",
+    "answerSource": "模拟 C 卷 · 第14题 · 实验 16"
+  },
+  {
+    "id": 62045,
+    "type": "multiple",
+    "topic": "C 卷 · 实验应用",
+    "number": 15,
+    "question": "三台路由器接在同一个广播网段，首次同时选举 DR 和 BDR，接口优先级都为 1，Router ID 分别为 1.1.1.1、2.2.2.2、3.3.3.3。哪些说法正确？",
+    "options": [
+      {
+        "key": "A",
+        "text": "R1 因 Router ID 最小当选 DR"
+      },
+      {
+        "key": "B",
+        "text": "R3 当选 DR"
+      },
+      {
+        "key": "C",
+        "text": "R2 当选 BDR"
+      },
+      {
+        "key": "D",
+        "text": "稳定后再接入同优先级、Router ID 更大的 R4，R4 会立刻抢走 DR"
+      }
+    ],
+    "answer": [
+      "B",
+      "C"
+    ],
+    "explanation": "先比接口优先级，再比 Router ID，均取大者。稳定后选举不抢占。注意这里和 LACP 优先级数值越小越优先正好相反。",
+    "source": "实验 16",
+    "answerSource": "模拟 C 卷 · 第15题 · 实验 16"
+  }
+]

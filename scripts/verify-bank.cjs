@@ -39,3 +39,19 @@ assert.throws(() => vm.runInContext('validateBank([{...cloud[5], answer: []}])',
 assert.throws(() => vm.runInContext('validateBank([{...cloud[5], answerStatus: "ungraded"}])', context));
 
 console.log('PASS: 104 Mayuan questions, 91 cloud questions, corrected question 6, ungraded schema and grading checks.');
+for (const [file, count] of [['network-questions.json', 39], ['network-mock.json', 45]]) {
+  context.network = JSON.parse(fs.readFileSync(path.join(root, file), 'utf8'));
+  const items = vm.runInContext('validateBank(network)', context);
+  assert.equal(items.length, count);
+  assert.ok(items.every(q => q.explanation && q.answerSource && q.topic && q.answer.length));
+  if (file === 'network-questions.json') {
+    assert.equal(items.filter(q => q.type === 'multiple').length, 16);
+    continue;
+  }
+  for (const letter of 'ABC') {
+    const paper = items.filter(q => q.topic.startsWith(letter));
+    assert.equal(paper.length, 15);
+    assert.ok(paper.every((q, i) => q.number === i + 1 && q.type === (i < 10 ? 'single' : 'multiple')));
+  }
+}
+console.log('PASS: 39 network homework questions and 3 mock papers of 10 single + 5 multiple.');

@@ -4,6 +4,18 @@ const BANK_KEY = "quiz_selected_bank";
 const $ = (id) => document.getElementById(id);
 const modeNames = {sequence: "顺序练习", random: "随机练习", wrong: "错题本", starred: "我的收藏"};
 const banks = {
+  network: {
+    file: "./network-questions.json",
+    name: "互联原题",
+    title: "网络互联 · 学习通",
+    source: "学习通理论作业 39 题，按平台答案计分。配图已转成文字，题目有歧义时请看解析。",
+  },
+  mock: {
+    file: "./network-mock.json",
+    name: "互联模拟",
+    title: "网络互联 · 考前模拟",
+    source: "根据课件与实验编写。按试卷筛选 A、B 或 C 卷，每卷 10 道单选、5 道多选。多选须全部选对。",
+  },
   cloud: {
     file: "./cloud-questions.json",
     name: "云计算",
@@ -174,7 +186,7 @@ function renderGroups() {
     const group = groupFor(question);
     groups.set(group, (groups.get(group) || 0) + 1);
   }
-  const label = activeBank === "cloud" ? "章节" : activeBank === "mayuan" ? "年份" : "分组";
+  const label = activeBank === "mock" ? "试卷" : ["cloud","network"].includes(activeBank) ? "章节" : activeBank === "mayuan" ? "年份" : "分组";
   $("groupFilter").hidden = groups.size <= 1;
   $("yearSelect").hidden = groups.size <= 1;
   $("groupLabel").textContent = activeBank === "mayuan" ? "试卷年份" : label;
@@ -212,6 +224,7 @@ function changeFilter(key, value) {
   if (state[key] === value) return;
   if (key === "mode") setMode(value);
   else state[key] = value;
+  if (key === "year" && activeBank === "mock") syncBankLink();
   updateOrder();
 }
 function current(){return state && byId.get(state.order[state.index]);}
@@ -394,6 +407,17 @@ async function switchBank(bankId) {
     $("bankSelect").disabled = false;
   }
 }
+function isBuiltIn(id) {
+  return Object.hasOwn(banks, id) && Boolean(banks[id].file);
+}
+function syncBankLink() {
+  const url = new URL(location.href);
+  if (activeBank === "imported") url.searchParams.delete("bank");
+  else url.searchParams.set("bank", activeBank);
+  if (activeBank === "mock" && state.year !== "all") url.searchParams.set("paper", state.year[0]);
+  else url.searchParams.delete("paper");
+  history.replaceState(null, "", url);
+}
 async function boot(){
   try{
     let data;
@@ -406,14 +430,21 @@ async function boot(){
       try { importedBank = validateBank(JSON.parse(data)); }
       catch { notice("上次导入的题库无法读取。",true); }
     }
-    const bankId = savedBank === "mayuan" ? "mayuan" : importedBank && (!savedBank || savedBank === "imported") ? "imported" : "cloud";
+    const params = new URLSearchParams(location.search);
+    const requested = params.get("bank");
+    const bankId = isBuiltIn(requested) ? requested : isBuiltIn(savedBank) ? savedBank :
+      importedBank && (!savedBank || savedBank === "imported") ? "imported" : "cloud";
     await switchBank(bankId);
+    if (bankId === "mock" && params.has("paper")) {
+      const paper = questions.find(q => q.topic[0] === params.get("paper"))?.topic;
+      if (paper && paper !== state.year) changeFilter("year", paper);
+    }
   }catch(error){showEmpty("题库暂时无法加载","请检查网络后重试，也可以导入 JSON 题库。");$("emptyAction").textContent="重新加载";}
 }
 document.querySelectorAll("[data-mode]").forEach(b=>b.addEventListener("click",()=>{if(state)changeFilter("mode",b.dataset.mode);}));
 document.querySelectorAll("[data-type]").forEach(b=>b.addEventListener("click",()=>{if(state)changeFilter("type",b.dataset.type);}));
 $("bankSelect").addEventListener("change",async e=>{
-  try { await switchBank(e.target.value); notice(""); }
+  try { await switchBank(e.target.value); syncBankLink(); notice(""); }
   catch { notice("题库加载失败，请检查网络后再试。",true); }
 });
 $("yearSelect").addEventListener("change",e=>{if(state)changeFilter("year",e.target.value);});
@@ -428,6 +459,7 @@ $("emptyAction").addEventListener("click",()=>{
   if (!state.order.length) {
     setMode("sequence");
     Object.assign(state,{year:"all",type:"all",search:""});
+    if (activeBank === "mock") syncBankLink();
     $("searchInput").value="";
     updateOrder();
   } else {
@@ -451,6 +483,7 @@ $("importFile").addEventListener("change",async e=>{
     localStorage.setItem(IMPORT_KEY,JSON.stringify(bank));
     importedBank = bank;
     await switchBank("imported");
+    syncBankLink();
     notice("已导入 "+bank.length+" 道题，保存在此浏览器。");
     document.querySelector(".file-menu").open=false;
   }catch(error){notice("导入失败："+(error instanceof SyntaxError?"文件不是有效的 JSON。":error.message)+" 当前题库未更改。",true);}

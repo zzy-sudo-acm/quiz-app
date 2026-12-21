@@ -138,6 +138,7 @@ svg {
 .star-button:hover, .star-button[aria-pressed="true"] { background: var(--soft); }
 .star-button[aria-pressed="true"] svg { fill: var(--accent); }
 #questionText {
+  white-space: pre-line;
   font-size: 22px;
   line-height: 1.55;
   margin: 8px 0 19px;

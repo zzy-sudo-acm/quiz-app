@@ -6,6 +6,12 @@
 
 默认打开云计算选择题。右上角可切换题库，各题库单独保存答题进度、错题和收藏。
 
+### 网络互联
+
+[学习通原题](https://zzy-sudo-acm.github.io/quiz-app/?bank=network) 共 39 题，23 道单选、16 道多选。图中条件转写为文字，按学习通答案计分，个别题的口径差异见解析。
+
+模拟题按课件与实验编写，每卷 10 道单选、5 道多选。可在试卷筛选中切换 [A 卷 · 易错命令](https://zzy-sudo-acm.github.io/quiz-app/?bank=mock&paper=A)、[B 卷 · 课件重点](https://zzy-sudo-acm.github.io/quiz-app/?bank=mock&paper=B) 和 [C 卷 · 实验应用](https://zzy-sudo-acm.github.io/quiz-app/?bank=mock&paper=C)。两套题库分开保存进度。
+
 ### 云计算
 
 《学习通选择题》共 91 道单选，保留原题干和选项。
