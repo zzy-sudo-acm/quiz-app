@@ -58,11 +58,20 @@ console.log('PASS: 39 network homework questions and 3 mock papers of 10 single 
 
 const coa = JSON.parse(fs.readFileSync(path.join(root, 'coa-questions.json'), 'utf8'));
 context.coa = coa;
-assert.equal(vm.runInContext('validateBank(coa).length', context),95);
-assert.equal(coa.filter(q=>q.topic==='单选题'&&q.options.length===4).length,63);
-assert.equal(coa.filter(q=>q.topic==='判断题'&&q.options.length===2).length,32);
-assert.equal(coa.slice(0,63).map(q=>q.answer[0]).join(''),'ACABCDAABBDCCDDAABBBBABDDABBAACBCCADCDBAADCBCBBDBCDBACABDBCBACC');
-assert.equal(coa.slice(63).map(q=>q.answer[0]==='A'?'T':'F').join(''),'TFTFTFFTTTTTFFTTTTFFFTTTFFFTFFFT');
-assert.ok(coa.every((q,i)=>q.number===(i<63?i+1:i-62)));
-assert.ok(coa[45].explanation.includes('3576'));
-console.log('PASS: 63 single choice and 32 true/false questions; source keys, numbering and errata.');
+assert.equal(vm.runInContext('validateBank(coa).length', context),89);
+assert.equal(coa.filter(q=>q.topic==='单选题'&&q.options.length===4).length,58);
+assert.equal(coa.filter(q=>q.topic==='判断题'&&q.options.length===2).length,31);
+assert.equal(coa.slice(0,58).map(q=>q.answer[0]).join(''),'ACABCDAABBDCCDDABBBDDABBAACCCADCDBAADCBCBBDBCDBACABDBCBACC');
+assert.equal(coa.slice(58).map(q=>q.answer[0]==='A'?'T':'F').join(''),'TFTFTFFTTTTTFFTTTTFFFTTTFFFTFFT');
+assert.deepEqual(coa.filter(q=>q.topic==='单选题').map(q=>q.number),Array.from({length:63},(_,i)=>i+1).filter(n=>![16,18,21,22,32].includes(n)));
+assert.deepEqual(coa.filter(q=>q.topic==='判断题').map(q=>q.number),Array.from({length:32},(_,i)=>i+1).filter(n=>n!==29));
+assert.ok(coa.find(q=>q.topic==='单选题'&&q.number===46).explanation.includes('3576'));
+const kept=coa[0].id, dropped=2026122416, next=2026122417;
+context.prior={order:[kept,dropped,next],index:2,round:{[kept]:{selected:['A'],correct:true},[dropped]:{selected:['A'],correct:true}},wrong:[dropped],starred:[kept,dropped],randomOrder:[next,dropped,kept]};
+const migrated=vm.runInContext('migrateDedupProgress(prior,new Map(coa.map(q=>[q.id,q])))',context);
+assert.equal(migrated.index,1);
+assert.equal(JSON.stringify(migrated.order),JSON.stringify([kept,next]));
+assert.equal(migrated.round[kept].correct,true);
+assert.equal(migrated.round[dropped],undefined);
+assert.equal(JSON.stringify(migrated.starred),JSON.stringify([kept]));
+console.log('PASS: 58 single choice, 31 true/false; source keys, original numbers, errata, surviving progress migration.');

@@ -4,7 +4,7 @@ const BANK_KEY = "quiz_selected_bank_20261224";
 const $ = (id) => document.getElementById(id);
 const modeNames = {sequence: "顺序练习", random: "随机练习", wrong: "错题本", starred: "我的收藏"};
 const banks = {
-  coa: {file: "./coa-questions.json", name: "计组期末", title: "计算机组成原理 · 期末选择与判断", source: "腾讯文档背题汇总：63 道单选 + 32 道判断，保留原题号、选项顺序及文档标答；勘误见答题反馈。"},
+  coa: {file: "./coa-questions.json", name: "计组期末", title: "计算机组成原理 · 期末选择与判断", source: "腾讯文档背题汇总：58 道单选 + 31 道判断（原95题去重），保留原题号、选项顺序及文档标答；勘误见答题反馈。"},
   network: {
     file: "./network-questions.json",
     name: "互联原题",
@@ -127,6 +127,19 @@ function readProgress(saved) {
   }
   return {round, drafts};
 }
+function migrateDedupProgress(prior, byId) {
+  const keep = id => byId.has(Number(id));
+  const filterMap = obj => Object.fromEntries(Object.entries(obj || {}).filter(([id])=>keep(id)));
+  const order=prior.order.filter(keep);
+  const priorIndex=Number.isInteger(prior.index)?Math.min(Math.max(0,prior.index),prior.order.length):0;
+  return {...prior, order, index:Math.min(order.length,prior.order.slice(0,priorIndex).filter(keep).length),
+    round:filterMap(prior.round), drafts:filterMap(prior.drafts), history:filterMap(prior.history),
+    wrong:Array.isArray(prior.wrong)?prior.wrong.filter(keep):[],
+    starred:Array.isArray(prior.starred)?prior.starred.filter(keep):[],
+    randomOrder:Array.isArray(prior.randomOrder)?prior.randomOrder.filter(keep):[],
+    modeProgress:Object.fromEntries(Object.entries(prior.modeProgress||{}).map(([mode,p])=>[mode,{round:filterMap(p?.round),drafts:filterMap(p?.drafts)}]))
+  };
+}
 function activate(bank, bankId) {
   questions=bank; activeBank=bankId; byId=new Map(bank.map(q=>[q.id,q]));
   storageKey="mayuan_progress_v1_"+fingerprint(bank);
@@ -137,6 +150,13 @@ function activate(bank, bankId) {
     if (raw === null && bankId === "cloud" && storageKey === "mayuan_progress_v1_c5242458") {
       raw = localStorage.getItem("mayuan_progress_v1_712400a1");
       migrated = raw !== null;
+    }
+    if (raw === null && bankId === "coa" && storageKey === "mayuan_progress_v1_e73e23a0") {
+      const prior=JSON.parse(localStorage.getItem("mayuan_progress_v1_bb72bc78"));
+      if(prior && Array.isArray(prior.order)){
+        raw=JSON.stringify(migrateDedupProgress(prior, byId));
+        migrated=true;
+      }
     }
     saved = JSON.parse(raw);
   } catch {}

@@ -1,4 +1,4 @@
-const CACHE_NAME = "quiz-book-v7-coa";
+const CACHE_NAME = "quiz-book-v8-coa-dedup";
 const APP_FILES = [
   "./index.html",
   "./style.css",

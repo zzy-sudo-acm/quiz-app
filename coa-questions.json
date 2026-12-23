@@ -452,37 +452,6 @@
     "answerSource": "腾讯文档标注答案"
   },
   {
-    "id": 2026122416,
-    "type": "single",
-    "topic": "单选题",
-    "number": 16,
-    "question": "单总线处理器中所有指令的指令周期为一个时钟周期。下列关于单总线处理器的叙述中，错误的是（ ）。",
-    "options": [
-      {
-        "key": "A",
-        "text": "可以采用单总线结构数据通路"
-      },
-      {
-        "key": "B",
-        "text": "处理器时钟频率较低"
-      },
-      {
-        "key": "C",
-        "text": "在指令执行过程中控制信号不变"
-      },
-      {
-        "key": "D",
-        "text": "每条指令的 CPI（Cycles Per Instruction，每条指令平均时钟周期数）为 1"
-      }
-    ],
-    "answer": [
-      "A"
-    ],
-    "source": "《计算机组成原理》选择与判断题背题汇总",
-    "answerSource": "腾讯文档标注答案",
-    "explanation": "【原文勘误】题干应为“单周期处理器”，与第 8 题重复，按原文标答选 A。"
-  },
-  {
     "id": 2026122417,
     "type": "single",
     "topic": "单选题",
@@ -508,36 +477,6 @@
     ],
     "answer": [
       "A"
-    ],
-    "source": "《计算机组成原理》选择与判断题背题汇总",
-    "answerSource": "腾讯文档标注答案"
-  },
-  {
-    "id": 2026122418,
-    "type": "single",
-    "topic": "单选题",
-    "number": 18,
-    "question": "某计算机主存空间为 4 GB，字长为 32 位，按字节编址，采用 32 位定长指令字格式。若指令按字边界对齐存放，则程序计数器（PC，Program Counter）和指令寄存器（IR，Instruction Register）的位数至少分别是（ ）。",
-    "options": [
-      {
-        "key": "A",
-        "text": "30、30"
-      },
-      {
-        "key": "B",
-        "text": "30、32"
-      },
-      {
-        "key": "C",
-        "text": "32、30"
-      },
-      {
-        "key": "D",
-        "text": "32、32"
-      }
-    ],
-    "answer": [
-      "B"
     ],
     "source": "《计算机组成原理》选择与判断题背题汇总",
     "answerSource": "腾讯文档标注答案"
@@ -598,66 +537,6 @@
     ],
     "answer": [
       "B"
-    ],
-    "source": "《计算机组成原理》选择与判断题背题汇总",
-    "answerSource": "腾讯文档标注答案"
-  },
-  {
-    "id": 2026122421,
-    "type": "single",
-    "topic": "单选题",
-    "number": 21,
-    "question": "有关浮点数加减法运算的叙述中，正确的是（ ）。\nI．对阶操作不会引起阶码上溢或下溢\nII．右规和尾数舍入都可能引起阶码上溢\nIII．左规时可能引起阶码下溢\nIV．尾数溢出时结果不一定溢出",
-    "options": [
-      {
-        "key": "A",
-        "text": "I、III、IV"
-      },
-      {
-        "key": "B",
-        "text": "I、II、III、IV"
-      },
-      {
-        "key": "C",
-        "text": "I、II、III"
-      },
-      {
-        "key": "D",
-        "text": "II、III、IV"
-      }
-    ],
-    "answer": [
-      "B"
-    ],
-    "source": "《计算机组成原理》选择与判断题背题汇总",
-    "answerSource": "腾讯文档标注答案"
-  },
-  {
-    "id": 2026122422,
-    "type": "single",
-    "topic": "单选题",
-    "number": 22,
-    "question": "某计算机按字节编址，指令字长固定且只有两种指令格式，其中三地址指令 29 条，二地址指令 107 条，每个地址字段为 6 位，则指令字长至少应该是（ ）。",
-    "options": [
-      {
-        "key": "A",
-        "text": "24 位"
-      },
-      {
-        "key": "B",
-        "text": "26 位"
-      },
-      {
-        "key": "C",
-        "text": "28 位"
-      },
-      {
-        "key": "D",
-        "text": "32 位"
-      }
-    ],
-    "answer": [
-      "A"
     ],
     "source": "《计算机组成原理》选择与判断题背题汇总",
     "answerSource": "腾讯文档标注答案"
@@ -928,36 +807,6 @@
     ],
     "answer": [
       "C"
-    ],
-    "source": "《计算机组成原理》选择与判断题背题汇总",
-    "answerSource": "腾讯文档标注答案"
-  },
-  {
-    "id": 2026122432,
-    "type": "single",
-    "topic": "单选题",
-    "number": 32,
-    "question": "寄存器间接寻址方式中，操作数处在（ ）。",
-    "options": [
-      {
-        "key": "A",
-        "text": "通用寄存器"
-      },
-      {
-        "key": "B",
-        "text": "内存单元"
-      },
-      {
-        "key": "C",
-        "text": "程序计数器（PC，Program Counter）"
-      },
-      {
-        "key": "D",
-        "text": "堆栈"
-      }
-    ],
-    "answer": [
-      "B"
     ],
     "source": "《计算机组成原理》选择与判断题背题汇总",
     "answerSource": "腾讯文档标注答案"
@@ -2509,28 +2358,6 @@
     ],
     "answer": [
       "A"
-    ],
-    "source": "《计算机组成原理》选择与判断题背题汇总",
-    "answerSource": "腾讯文档标注答案"
-  },
-  {
-    "id": 2026122492,
-    "type": "single",
-    "topic": "判断题",
-    "number": 29,
-    "question": "CPU 在一条指令执行的任意时刻都可以响应中断请求，无需等到当前指令执行完毕。",
-    "options": [
-      {
-        "key": "A",
-        "text": "正确（T）"
-      },
-      {
-        "key": "B",
-        "text": "错误（F）"
-      }
-    ],
-    "answer": [
-      "B"
     ],
     "source": "《计算机组成原理》选择与判断题背题汇总",
     "answerSource": "腾讯文档标注答案"
