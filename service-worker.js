@@ -1,8 +1,9 @@
-const CACHE_NAME = "quiz-book-v6";
+const CACHE_NAME = "quiz-book-v7-coa";
 const APP_FILES = [
   "./index.html",
   "./style.css",
   "./app.js",
+  "./coa-questions.json",
   "./questions.json",
   "./cloud-questions.json",
   "./network-questions.json",

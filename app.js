@@ -1,9 +1,10 @@
 "use strict";
 const IMPORT_KEY = "mayuan_import_v1";
-const BANK_KEY = "quiz_selected_bank";
+const BANK_KEY = "quiz_selected_bank_20261224";
 const $ = (id) => document.getElementById(id);
 const modeNames = {sequence: "顺序练习", random: "随机练习", wrong: "错题本", starred: "我的收藏"};
 const banks = {
+  coa: {file: "./coa-questions.json", name: "计组期末", title: "计算机组成原理 · 期末选择与判断", source: "腾讯文档背题汇总：63 道单选 + 32 道判断，保留原题号、选项顺序及文档标答；勘误见答题反馈。"},
   network: {
     file: "./network-questions.json",
     name: "互联原题",
@@ -30,7 +31,7 @@ const banks = {
   },
   imported: {name: "我的题库", title: "我的题库", source: ""},
 };
-let questions = [], byId = new Map(), state, storageKey = "", activeBank = "cloud";
+let questions = [], byId = new Map(), state, storageKey = "", activeBank = "coa";
 let importedBank;
 function freshState() {
   return {mode:"sequence",year:"all",type:"all",search:"",index:0,order:[],round:{},drafts:{},history:{},wrong:[],starred:[],modeProgress:{},randomOrder:[]};
@@ -186,7 +187,7 @@ function renderGroups() {
     const group = groupFor(question);
     groups.set(group, (groups.get(group) || 0) + 1);
   }
-  const label = activeBank === "mock" ? "试卷" : ["cloud","network"].includes(activeBank) ? "章节" : activeBank === "mayuan" ? "年份" : "分组";
+  const label = activeBank === "coa" ? "题型" : activeBank === "mock" ? "试卷" : ["cloud","network"].includes(activeBank) ? "章节" : activeBank === "mayuan" ? "年份" : "分组";
   $("groupFilter").hidden = groups.size <= 1;
   $("yearSelect").hidden = groups.size <= 1;
   $("groupLabel").textContent = activeBank === "mayuan" ? "试卷年份" : label;
@@ -348,8 +349,8 @@ function renderQuestion(){
   }
   $("quizPanel").hidden=false;$("emptyPanel").hidden=true;
   const result=state.round[q.id],selected=result?.selected||state.drafts[q.id]||[];
-  $("typeText").textContent=q.type==="multiple"?"多选题":"单选题";
-  $("sourceText").textContent = q.topic || [q.year, q.number && "原卷第 "+q.number+" 题", q.page && "第 "+q.page+" 页"].filter(Boolean).join(" / ");
+  $("typeText").textContent=q.topic==="判断题"&&activeBank==="coa"?"判断题":q.type==="multiple"?"多选题":"单选题";
+  $("sourceText").textContent = activeBank==="coa"? "原文第 "+q.number+" 题" : q.topic || [q.year, q.number && "原卷第 "+q.number+" 题", q.page && "第 "+q.page+" 页"].filter(Boolean).join(" / ");
   $("sourceText").title=q.source||"";
   $("questionText").textContent=q.question;
   $("selectHint").hidden = Boolean(result) || q.type !== "multiple";
@@ -366,7 +367,7 @@ function renderQuestion(){
     const key = document.createElement("span");
     const text = document.createElement(/^(?:docker\s+[a-z]|FROM$|RUN$|CMD$|ENTRYPOINT$|COPY$|ADD$|WORKDIR$|EXPOSE$)/i.test(option.text) ? "code" : "span");
     key.className = "option-key";
-    key.textContent = option.key;
+    key.textContent = activeBank==="coa"&&q.topic==="判断题"?(option.key==="A"?"T":"F"):option.key;
     text.className = "option-text";
     text.textContent = option.text;
     b.append(key, text);
@@ -378,7 +379,7 @@ function renderQuestion(){
     $("feedback").classList.toggle("wrong",result.correct === false);
     $("feedback").classList.toggle("ungraded",result.correct === null);
     $("resultText").textContent=result.correct === null ? "本题不计分" : result.correct ? "回答正确" : "待巩固";
-    $("answerText").textContent="你的选择 "+selected.join("、")+(q.answer.length ? " · 参考答案 "+q.answer.join("、") : "");
+    $("answerText").textContent="你的选择 "+(activeBank==="coa"&&q.topic==="判断题"?selected.map(k=>k==="A"?"正确":"错误").join("、"):selected.join("、"))+(q.answer.length ? " · 参考答案 "+(activeBank==="coa"&&q.topic==="判断题"?q.answer.map(k=>k==="A"?"正确":"错误").join("、"):q.answer.join("、")) : "");
     $("explanationText").textContent=q.explanation||"";
     $("questionNote").textContent=q.note||"";$("questionNote").hidden=!q.note;
     $("answerSource").textContent=q.answerSource||"答案由导入题库提供";
@@ -433,7 +434,7 @@ async function boot(){
     const params = new URLSearchParams(location.search);
     const requested = params.get("bank");
     const bankId = isBuiltIn(requested) ? requested : isBuiltIn(savedBank) ? savedBank :
-      importedBank && (!savedBank || savedBank === "imported") ? "imported" : "cloud";
+      savedBank === "imported" && importedBank ? "imported" : "coa";
     await switchBank(bankId);
     if (bankId === "mock" && params.has("paper")) {
       const paper = questions.find(q => q.topic[0] === params.get("paper"))?.topic;

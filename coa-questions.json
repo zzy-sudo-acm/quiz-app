@@ -1,0 +1,2605 @@
+[
+  {
+    "id": 2026122401,
+    "type": "single",
+    "topic": "单选题",
+    "number": 1,
+    "question": "计算机硬件能够直接执行的是（ ）。\nI．机器语言程序　II．汇编语言程序　III．硬件描述语言程序",
+    "options": [
+      {
+        "key": "A",
+        "text": "仅 I"
+      },
+      {
+        "key": "B",
+        "text": "仅 I、II"
+      },
+      {
+        "key": "C",
+        "text": "仅 I、III"
+      },
+      {
+        "key": "D",
+        "text": "I、II、III"
+      }
+    ],
+    "answer": [
+      "A"
+    ],
+    "source": "《计算机组成原理》选择与判断题背题汇总",
+    "answerSource": "腾讯文档标注答案"
+  },
+  {
+    "id": 2026122402,
+    "type": "single",
+    "topic": "单选题",
+    "number": 2,
+    "question": "下列选项中，描述浮点数运算速度指标的是（ ）。",
+    "options": [
+      {
+        "key": "A",
+        "text": "MIPS（Million Instructions Per Second，每秒百万条指令）"
+      },
+      {
+        "key": "B",
+        "text": "CPI（Cycles Per Instruction，每条指令平均时钟周期数）"
+      },
+      {
+        "key": "C",
+        "text": "MFLOPS（Million Floating-point Operations Per Second，每秒百万次浮点运算）"
+      },
+      {
+        "key": "D",
+        "text": "IPC（Instructions Per Cycle，每时钟周期执行指令数）"
+      }
+    ],
+    "answer": [
+      "C"
+    ],
+    "source": "《计算机组成原理》选择与判断题背题汇总",
+    "answerSource": "腾讯文档标注答案"
+  },
+  {
+    "id": 2026122403,
+    "type": "single",
+    "topic": "单选题",
+    "number": 3,
+    "question": "程序 P 在机器 M 上的执行时间是 24 秒，编译优化后 P 的指令数减少到原来的 75%，同时机器主频提高到原来的 1.5 倍（CPI 不变），则 P 在 M 上的执行时间是（ ）。",
+    "options": [
+      {
+        "key": "A",
+        "text": "12 秒"
+      },
+      {
+        "key": "B",
+        "text": "16 秒"
+      },
+      {
+        "key": "C",
+        "text": "18 秒"
+      },
+      {
+        "key": "D",
+        "text": "36 秒"
+      }
+    ],
+    "answer": [
+      "A"
+    ],
+    "source": "《计算机组成原理》选择与判断题背题汇总",
+    "answerSource": "腾讯文档标注答案"
+  },
+  {
+    "id": 2026122404,
+    "type": "single",
+    "topic": "单选题",
+    "number": 4,
+    "question": "由 3 个“1”和 5 个“0”组成的 8 位二进制补码，能表示的最小整数是（ ）。",
+    "options": [
+      {
+        "key": "A",
+        "text": "-126"
+      },
+      {
+        "key": "B",
+        "text": "-125"
+      },
+      {
+        "key": "C",
+        "text": "-32"
+      },
+      {
+        "key": "D",
+        "text": "-3"
+      }
+    ],
+    "answer": [
+      "B"
+    ],
+    "source": "《计算机组成原理》选择与判断题背题汇总",
+    "answerSource": "腾讯文档标注答案"
+  },
+  {
+    "id": 2026122405,
+    "type": "single",
+    "topic": "单选题",
+    "number": 5,
+    "question": "下列有关处理器时钟脉冲信号的叙述中，错误的是（ ）。",
+    "options": [
+      {
+        "key": "A",
+        "text": "时钟脉冲信号由机器脉冲源发出的脉冲信号经整形和分频后形成"
+      },
+      {
+        "key": "B",
+        "text": "时钟脉冲信号的宽度称为时钟周期，时钟周期的倒数为机器主频"
+      },
+      {
+        "key": "C",
+        "text": "处理器总是在每来一个时钟脉冲信号时就开始执行一条新的指令"
+      },
+      {
+        "key": "D",
+        "text": "时钟周期以相邻状态单元间组合逻辑电路的最大延迟为基准确定"
+      }
+    ],
+    "answer": [
+      "C"
+    ],
+    "source": "《计算机组成原理》选择与判断题背题汇总",
+    "answerSource": "腾讯文档标注答案",
+    "explanation": "文档口径选 C。严格来说，时钟周期为相邻同类边沿之间的间隔，脉冲宽度不一定等于周期。"
+  },
+  {
+    "id": 2026122406,
+    "type": "single",
+    "topic": "单选题",
+    "number": 6,
+    "question": "下列有关浮点数加减运算的叙述中，正确的是（ ）。\nI．对阶操作不会引起阶码上溢或下溢\nII．右规和尾数舍入都可能引起阶码上溢\nIII．左规时可能引起阶码下溢\nIV．尾数溢出时结果不一定溢出",
+    "options": [
+      {
+        "key": "A",
+        "text": "仅 II、III"
+      },
+      {
+        "key": "B",
+        "text": "仅 I、II、IV"
+      },
+      {
+        "key": "C",
+        "text": "仅 I、III、IV"
+      },
+      {
+        "key": "D",
+        "text": "I、II、III、IV"
+      }
+    ],
+    "answer": [
+      "D"
+    ],
+    "source": "《计算机组成原理》选择与判断题背题汇总",
+    "answerSource": "腾讯文档标注答案"
+  },
+  {
+    "id": 2026122407,
+    "type": "single",
+    "topic": "单选题",
+    "number": 7,
+    "question": "某计算机按字节编址，指令字长固定且只有两种指令格式，其中三地址指令 29 条，二地址指令 107 条，每个地址字段为 6 位，则指令字长至少应该是（ ）。",
+    "options": [
+      {
+        "key": "A",
+        "text": "24 位"
+      },
+      {
+        "key": "B",
+        "text": "26 位"
+      },
+      {
+        "key": "C",
+        "text": "28 位"
+      },
+      {
+        "key": "D",
+        "text": "32 位"
+      }
+    ],
+    "answer": [
+      "A"
+    ],
+    "source": "《计算机组成原理》选择与判断题背题汇总",
+    "answerSource": "腾讯文档标注答案"
+  },
+  {
+    "id": 2026122408,
+    "type": "single",
+    "topic": "单选题",
+    "number": 8,
+    "question": "单周期处理器中所有指令的指令周期为一个时钟周期。下列关于单周期处理器的叙述中，错误的是（ ）。",
+    "options": [
+      {
+        "key": "A",
+        "text": "可以采用单总线结构数据通路"
+      },
+      {
+        "key": "B",
+        "text": "处理器时钟频率较低"
+      },
+      {
+        "key": "C",
+        "text": "在指令执行过程中控制信号不变"
+      },
+      {
+        "key": "D",
+        "text": "每条指令的 CPI（Cycles Per Instruction，每条指令平均时钟周期数）为 1"
+      }
+    ],
+    "answer": [
+      "A"
+    ],
+    "source": "《计算机组成原理》选择与判断题背题汇总",
+    "answerSource": "腾讯文档标注答案"
+  },
+  {
+    "id": 2026122409,
+    "type": "single",
+    "topic": "单选题",
+    "number": 9,
+    "question": "某计算机主存空间为 4GB，字长为 32 位，按字节编址，采用 32 位定长指令格式。若指令按边界对齐存放，则程序计数器（PC）和指令计数器（IR）的位数至少分别是（ ）。",
+    "options": [
+      {
+        "key": "A",
+        "text": "30, 30"
+      },
+      {
+        "key": "B",
+        "text": "30, 32"
+      },
+      {
+        "key": "C",
+        "text": "32, 30"
+      },
+      {
+        "key": "D",
+        "text": "32, 32"
+      }
+    ],
+    "answer": [
+      "B"
+    ],
+    "source": "《计算机组成原理》选择与判断题背题汇总",
+    "answerSource": "腾讯文档标注答案",
+    "explanation": "IR 是指令寄存器。按字边界对齐，最低两位可省略，PC 最少 30 位，IR 32 位。"
+  },
+  {
+    "id": 2026122410,
+    "type": "single",
+    "topic": "单选题",
+    "number": 10,
+    "question": "下列寄存器中，汇编语言程序员可见的是（ ）。",
+    "options": [
+      {
+        "key": "A",
+        "text": "存储器地址寄存器（MAR，Memory Address Register）"
+      },
+      {
+        "key": "B",
+        "text": "程序计数器（PC，Program Counter）"
+      },
+      {
+        "key": "C",
+        "text": "存储器数据寄存器（MDR，Memory Data Register）"
+      },
+      {
+        "key": "D",
+        "text": "指令寄存器（IR，Instruction Register）"
+      }
+    ],
+    "answer": [
+      "B"
+    ],
+    "source": "《计算机组成原理》选择与判断题背题汇总",
+    "answerSource": "腾讯文档标注答案"
+  },
+  {
+    "id": 2026122411,
+    "type": "single",
+    "topic": "单选题",
+    "number": 11,
+    "question": "下列选项中，能缩短程序执行时间的措施是（ ）。\nI．提高 CPU（Central Processing Unit，中央处理器）时钟频率　II．优化数据通路结构　III．对程序进行编译优化",
+    "options": [
+      {
+        "key": "A",
+        "text": "仅 I 和 II"
+      },
+      {
+        "key": "B",
+        "text": "仅 I 和 III"
+      },
+      {
+        "key": "C",
+        "text": "仅 II 和 III"
+      },
+      {
+        "key": "D",
+        "text": "I、II、III"
+      }
+    ],
+    "answer": [
+      "D"
+    ],
+    "source": "《计算机组成原理》选择与判断题背题汇总",
+    "answerSource": "腾讯文档标注答案"
+  },
+  {
+    "id": 2026122412,
+    "type": "single",
+    "topic": "单选题",
+    "number": 12,
+    "question": "用海明码对长度为 8 位的数据进行检错纠错时，若能纠正一位错，则校验位数至少为（ ）。",
+    "options": [
+      {
+        "key": "A",
+        "text": "2"
+      },
+      {
+        "key": "B",
+        "text": "3"
+      },
+      {
+        "key": "C",
+        "text": "4"
+      },
+      {
+        "key": "D",
+        "text": "5"
+      }
+    ],
+    "answer": [
+      "C"
+    ],
+    "source": "《计算机组成原理》选择与判断题背题汇总",
+    "answerSource": "腾讯文档标注答案"
+  },
+  {
+    "id": 2026122413,
+    "type": "single",
+    "topic": "单选题",
+    "number": 13,
+    "question": "某计算机的 Cache（高速缓冲存储器）共有 16 块，采用 2 路组相联映射方式（即每组 2 块）。每个主存块大小为 32B，按字节编址。主存 129 号单元（地址为 129）所在主存块应装入到的 Cache 组号是（ ）。",
+    "options": [
+      {
+        "key": "A",
+        "text": "0"
+      },
+      {
+        "key": "B",
+        "text": "1"
+      },
+      {
+        "key": "C",
+        "text": "4"
+      },
+      {
+        "key": "D",
+        "text": "6"
+      }
+    ],
+    "answer": [
+      "C"
+    ],
+    "source": "《计算机组成原理》选择与判断题背题汇总",
+    "answerSource": "腾讯文档标注答案"
+  },
+  {
+    "id": 2026122414,
+    "type": "single",
+    "topic": "单选题",
+    "number": 14,
+    "question": "某计算机采用大端方式，按字节编址。某指令中操作数的机器数为 1234 FF00H，该操作数采用基址寻址方式，形式地址（用补码表示）为 FF12H，基址寄存器内容为 F000 0000H，则该操作数的 LSB（Least Significant Byte，最低有效字节）所在的地址是（ ）。",
+    "options": [
+      {
+        "key": "A",
+        "text": "F000 FF12H"
+      },
+      {
+        "key": "B",
+        "text": "F000 FF15H"
+      },
+      {
+        "key": "C",
+        "text": "EFFF FF12H"
+      },
+      {
+        "key": "D",
+        "text": "EFFF FF15H"
+      }
+    ],
+    "answer": [
+      "D"
+    ],
+    "source": "《计算机组成原理》选择与判断题背题汇总",
+    "answerSource": "腾讯文档标注答案"
+  },
+  {
+    "id": 2026122415,
+    "type": "single",
+    "topic": "单选题",
+    "number": 15,
+    "question": "相对于微程序控制器，硬布线控制器的特点是（ ）。",
+    "options": [
+      {
+        "key": "A",
+        "text": "指令执行速度慢，指令功能的修改和扩展容易"
+      },
+      {
+        "key": "B",
+        "text": "指令执行速度慢，指令功能的修改和扩展难"
+      },
+      {
+        "key": "C",
+        "text": "指令执行速度快，指令功能的修改和扩展容易"
+      },
+      {
+        "key": "D",
+        "text": "指令执行速度快，指令功能的修改和扩展难"
+      }
+    ],
+    "answer": [
+      "D"
+    ],
+    "source": "《计算机组成原理》选择与判断题背题汇总",
+    "answerSource": "腾讯文档标注答案"
+  },
+  {
+    "id": 2026122416,
+    "type": "single",
+    "topic": "单选题",
+    "number": 16,
+    "question": "单总线处理器中所有指令的指令周期为一个时钟周期。下列关于单总线处理器的叙述中，错误的是（ ）。",
+    "options": [
+      {
+        "key": "A",
+        "text": "可以采用单总线结构数据通路"
+      },
+      {
+        "key": "B",
+        "text": "处理器时钟频率较低"
+      },
+      {
+        "key": "C",
+        "text": "在指令执行过程中控制信号不变"
+      },
+      {
+        "key": "D",
+        "text": "每条指令的 CPI（Cycles Per Instruction，每条指令平均时钟周期数）为 1"
+      }
+    ],
+    "answer": [
+      "A"
+    ],
+    "source": "《计算机组成原理》选择与判断题背题汇总",
+    "answerSource": "腾讯文档标注答案",
+    "explanation": "【原文勘误】题干应为“单周期处理器”，与第 8 题重复，按原文标答选 A。"
+  },
+  {
+    "id": 2026122417,
+    "type": "single",
+    "topic": "单选题",
+    "number": 17,
+    "question": "某 C 语言程序段如下：\nfor (i=0; i<=9; i++)\n{\n    temp=1;\n    for (j=0; j<=i; j++)  temp *= a[j];\n    sum += temp;\n}\n下列关于数组 a 的访问局部性的描述中，正确的是（ ）。",
+    "options": [
+      {
+        "key": "A",
+        "text": "时间局部性和空间局部性皆有"
+      },
+      {
+        "key": "B",
+        "text": "无时间局部性，有空间局部性"
+      },
+      {
+        "key": "C",
+        "text": "有时间局部性，无空间局部性"
+      },
+      {
+        "key": "D",
+        "text": "时间局部性和空间局部性皆无"
+      }
+    ],
+    "answer": [
+      "A"
+    ],
+    "source": "《计算机组成原理》选择与判断题背题汇总",
+    "answerSource": "腾讯文档标注答案"
+  },
+  {
+    "id": 2026122418,
+    "type": "single",
+    "topic": "单选题",
+    "number": 18,
+    "question": "某计算机主存空间为 4 GB，字长为 32 位，按字节编址，采用 32 位定长指令字格式。若指令按字边界对齐存放，则程序计数器（PC，Program Counter）和指令寄存器（IR，Instruction Register）的位数至少分别是（ ）。",
+    "options": [
+      {
+        "key": "A",
+        "text": "30、30"
+      },
+      {
+        "key": "B",
+        "text": "30、32"
+      },
+      {
+        "key": "C",
+        "text": "32、30"
+      },
+      {
+        "key": "D",
+        "text": "32、32"
+      }
+    ],
+    "answer": [
+      "B"
+    ],
+    "source": "《计算机组成原理》选择与判断题背题汇总",
+    "answerSource": "腾讯文档标注答案"
+  },
+  {
+    "id": 2026122419,
+    "type": "single",
+    "topic": "单选题",
+    "number": 19,
+    "question": "下列存储器中，在工作期间需要周期性刷新的是（ ）。",
+    "options": [
+      {
+        "key": "A",
+        "text": "SRAM（Static Random Access Memory，静态随机存取存储器）"
+      },
+      {
+        "key": "B",
+        "text": "DRAM（Dynamic Random Access Memory，动态随机存取存储器）"
+      },
+      {
+        "key": "C",
+        "text": "ROM（Read-Only Memory，只读存储器）"
+      },
+      {
+        "key": "D",
+        "text": "FLASH（Flash Memory，闪存）"
+      }
+    ],
+    "answer": [
+      "B"
+    ],
+    "source": "《计算机组成原理》选择与判断题背题汇总",
+    "answerSource": "腾讯文档标注答案"
+  },
+  {
+    "id": 2026122420,
+    "type": "single",
+    "topic": "单选题",
+    "number": 20,
+    "question": "整数 x 的机器数为 1101 1000，分别对 x 进行逻辑右移 1 位和算术右移 1 位操作，得到的机器数各是多少？（ ）",
+    "options": [
+      {
+        "key": "A",
+        "text": "1110 1100、1110 1100"
+      },
+      {
+        "key": "B",
+        "text": "0110 1100、1110 1100"
+      },
+      {
+        "key": "C",
+        "text": "1110 1100、0110 1100"
+      },
+      {
+        "key": "D",
+        "text": "0110 1100、0110 1100"
+      }
+    ],
+    "answer": [
+      "B"
+    ],
+    "source": "《计算机组成原理》选择与判断题背题汇总",
+    "answerSource": "腾讯文档标注答案"
+  },
+  {
+    "id": 2026122421,
+    "type": "single",
+    "topic": "单选题",
+    "number": 21,
+    "question": "有关浮点数加减法运算的叙述中，正确的是（ ）。\nI．对阶操作不会引起阶码上溢或下溢\nII．右规和尾数舍入都可能引起阶码上溢\nIII．左规时可能引起阶码下溢\nIV．尾数溢出时结果不一定溢出",
+    "options": [
+      {
+        "key": "A",
+        "text": "I、III、IV"
+      },
+      {
+        "key": "B",
+        "text": "I、II、III、IV"
+      },
+      {
+        "key": "C",
+        "text": "I、II、III"
+      },
+      {
+        "key": "D",
+        "text": "II、III、IV"
+      }
+    ],
+    "answer": [
+      "B"
+    ],
+    "source": "《计算机组成原理》选择与判断题背题汇总",
+    "answerSource": "腾讯文档标注答案"
+  },
+  {
+    "id": 2026122422,
+    "type": "single",
+    "topic": "单选题",
+    "number": 22,
+    "question": "某计算机按字节编址，指令字长固定且只有两种指令格式，其中三地址指令 29 条，二地址指令 107 条，每个地址字段为 6 位，则指令字长至少应该是（ ）。",
+    "options": [
+      {
+        "key": "A",
+        "text": "24 位"
+      },
+      {
+        "key": "B",
+        "text": "26 位"
+      },
+      {
+        "key": "C",
+        "text": "28 位"
+      },
+      {
+        "key": "D",
+        "text": "32 位"
+      }
+    ],
+    "answer": [
+      "A"
+    ],
+    "source": "《计算机组成原理》选择与判断题背题汇总",
+    "answerSource": "腾讯文档标注答案"
+  },
+  {
+    "id": 2026122423,
+    "type": "single",
+    "topic": "单选题",
+    "number": 23,
+    "question": "寄存器间接寻址方式中，操作数存在（ ）中。",
+    "options": [
+      {
+        "key": "A",
+        "text": "通用寄存器"
+      },
+      {
+        "key": "B",
+        "text": "内存单元"
+      },
+      {
+        "key": "C",
+        "text": "程序计数器（PC，Program Counter）"
+      },
+      {
+        "key": "D",
+        "text": "堆栈"
+      }
+    ],
+    "answer": [
+      "B"
+    ],
+    "source": "《计算机组成原理》选择与判断题背题汇总",
+    "answerSource": "腾讯文档标注答案"
+  },
+  {
+    "id": 2026122424,
+    "type": "single",
+    "topic": "单选题",
+    "number": 24,
+    "question": "假设变址寄存器 R 的内容为 1000H，指令中的形式地址为 2000H，地址 1000H 中的内容为 2000H，地址 2000H 中的内容为 3000H，地址 3000H 中的内容为 4000H，则变址寻址方式下访问到的操作数是（ ）。",
+    "options": [
+      {
+        "key": "A",
+        "text": "1000H"
+      },
+      {
+        "key": "B",
+        "text": "2000H"
+      },
+      {
+        "key": "C",
+        "text": "3000H"
+      },
+      {
+        "key": "D",
+        "text": "4000H"
+      }
+    ],
+    "answer": [
+      "D"
+    ],
+    "source": "《计算机组成原理》选择与判断题背题汇总",
+    "answerSource": "腾讯文档标注答案"
+  },
+  {
+    "id": 2026122425,
+    "type": "single",
+    "topic": "单选题",
+    "number": 25,
+    "question": "在运算器中不包含（ ）。",
+    "options": [
+      {
+        "key": "A",
+        "text": "状态寄存器（PSW，Program Status Word）"
+      },
+      {
+        "key": "B",
+        "text": "数据总线"
+      },
+      {
+        "key": "C",
+        "text": "ALU（Arithmetic Logic Unit，算术逻辑单元）"
+      },
+      {
+        "key": "D",
+        "text": "地址寄存器（MAR，Memory Address Register）"
+      }
+    ],
+    "answer": [
+      "D"
+    ],
+    "source": "《计算机组成原理》选择与判断题背题汇总",
+    "answerSource": "腾讯文档标注答案"
+  },
+  {
+    "id": 2026122426,
+    "type": "single",
+    "topic": "单选题",
+    "number": 26,
+    "question": "计算机操作的最小单位时间是（ ）。",
+    "options": [
+      {
+        "key": "A",
+        "text": "时钟周期"
+      },
+      {
+        "key": "B",
+        "text": "指令周期"
+      },
+      {
+        "key": "C",
+        "text": "CPU 周期"
+      },
+      {
+        "key": "D",
+        "text": "中断周期"
+      }
+    ],
+    "answer": [
+      "A"
+    ],
+    "source": "《计算机组成原理》选择与判断题背题汇总",
+    "answerSource": "腾讯文档标注答案"
+  },
+  {
+    "id": 2026122427,
+    "type": "single",
+    "topic": "单选题",
+    "number": 27,
+    "question": "以下叙述中（ ）是错误的。",
+    "options": [
+      {
+        "key": "A",
+        "text": "取指令操作是控制器固有的功能，不需要在操作码控制下完成"
+      },
+      {
+        "key": "B",
+        "text": "所有指令的地址都是由 PC+1 形成的"
+      },
+      {
+        "key": "C",
+        "text": "在指令长度相同的情况下，所有指令的取指操作都是相同的"
+      },
+      {
+        "key": "D",
+        "text": "一条指令包含取指、分析、执行三个阶段"
+      }
+    ],
+    "answer": [
+      "B"
+    ],
+    "source": "《计算机组成原理》选择与判断题背题汇总",
+    "answerSource": "腾讯文档标注答案"
+  },
+  {
+    "id": 2026122428,
+    "type": "single",
+    "topic": "单选题",
+    "number": 28,
+    "question": "一个 16K×32 位的存储器，其地址线和数据线的总和是（ ）。",
+    "options": [
+      {
+        "key": "A",
+        "text": "48"
+      },
+      {
+        "key": "B",
+        "text": "46"
+      },
+      {
+        "key": "C",
+        "text": "36"
+      },
+      {
+        "key": "D",
+        "text": "32"
+      }
+    ],
+    "answer": [
+      "B"
+    ],
+    "source": "《计算机组成原理》选择与判断题背题汇总",
+    "answerSource": "腾讯文档标注答案"
+  },
+  {
+    "id": 2026122429,
+    "type": "single",
+    "topic": "单选题",
+    "number": 29,
+    "question": "下列选项中，能引起外部中断的事件是（ ）。",
+    "options": [
+      {
+        "key": "A",
+        "text": "键盘输入"
+      },
+      {
+        "key": "B",
+        "text": "除数为零"
+      },
+      {
+        "key": "C",
+        "text": "浮点运算溢出"
+      },
+      {
+        "key": "D",
+        "text": "访存故障"
+      }
+    ],
+    "answer": [
+      "A"
+    ],
+    "source": "《计算机组成原理》选择与判断题背题汇总",
+    "answerSource": "腾讯文档标注答案"
+  },
+  {
+    "id": 2026122430,
+    "type": "single",
+    "topic": "单选题",
+    "number": 30,
+    "question": "总线按信号线的功能可以分为（ ）。",
+    "options": [
+      {
+        "key": "A",
+        "text": "数据、地址、控制"
+      },
+      {
+        "key": "B",
+        "text": "时序、数据、控制"
+      },
+      {
+        "key": "C",
+        "text": "地址、控制、时序"
+      },
+      {
+        "key": "D",
+        "text": "数据、地址、时序"
+      }
+    ],
+    "answer": [
+      "A"
+    ],
+    "source": "《计算机组成原理》选择与判断题背题汇总",
+    "answerSource": "腾讯文档标注答案"
+  },
+  {
+    "id": 2026122431,
+    "type": "single",
+    "topic": "单选题",
+    "number": 31,
+    "question": "下列存储部件中，不属于计算机三级存储体系范畴的是（ ）。",
+    "options": [
+      {
+        "key": "A",
+        "text": "缓存（Cache，高速缓冲存储器）"
+      },
+      {
+        "key": "B",
+        "text": "硬盘"
+      },
+      {
+        "key": "C",
+        "text": "寄存器组"
+      },
+      {
+        "key": "D",
+        "text": "主存"
+      }
+    ],
+    "answer": [
+      "C"
+    ],
+    "source": "《计算机组成原理》选择与判断题背题汇总",
+    "answerSource": "腾讯文档标注答案"
+  },
+  {
+    "id": 2026122432,
+    "type": "single",
+    "topic": "单选题",
+    "number": 32,
+    "question": "寄存器间接寻址方式中，操作数处在（ ）。",
+    "options": [
+      {
+        "key": "A",
+        "text": "通用寄存器"
+      },
+      {
+        "key": "B",
+        "text": "内存单元"
+      },
+      {
+        "key": "C",
+        "text": "程序计数器（PC，Program Counter）"
+      },
+      {
+        "key": "D",
+        "text": "堆栈"
+      }
+    ],
+    "answer": [
+      "B"
+    ],
+    "source": "《计算机组成原理》选择与判断题背题汇总",
+    "answerSource": "腾讯文档标注答案"
+  },
+  {
+    "id": 2026122433,
+    "type": "single",
+    "topic": "单选题",
+    "number": 33,
+    "question": "电子计算机的算术／逻辑单元、控制单元及存储器合称为（ ）。",
+    "options": [
+      {
+        "key": "A",
+        "text": "CPU（Central Processing Unit，中央处理器）"
+      },
+      {
+        "key": "B",
+        "text": "ALU（Arithmetic Logic Unit，算术逻辑单元）"
+      },
+      {
+        "key": "C",
+        "text": "主机"
+      },
+      {
+        "key": "D",
+        "text": "UP（Uniprocessor / Microprocessor，微处理器）"
+      }
+    ],
+    "answer": [
+      "C"
+    ],
+    "source": "《计算机组成原理》选择与判断题背题汇总",
+    "answerSource": "腾讯文档标注答案"
+  },
+  {
+    "id": 2026122434,
+    "type": "single",
+    "topic": "单选题",
+    "number": 34,
+    "question": "当定点运算发生溢出时，应（ ）。",
+    "options": [
+      {
+        "key": "A",
+        "text": "向左规格化"
+      },
+      {
+        "key": "B",
+        "text": "向右规格化"
+      },
+      {
+        "key": "C",
+        "text": "发出出错信息"
+      },
+      {
+        "key": "D",
+        "text": "舍入处理"
+      }
+    ],
+    "answer": [
+      "C"
+    ],
+    "source": "《计算机组成原理》选择与判断题背题汇总",
+    "answerSource": "腾讯文档标注答案"
+  },
+  {
+    "id": 2026122435,
+    "type": "single",
+    "topic": "单选题",
+    "number": 35,
+    "question": "下列数中最大的数是（ ）。",
+    "options": [
+      {
+        "key": "A",
+        "text": "(10011001)₂"
+      },
+      {
+        "key": "B",
+        "text": "(227)₈"
+      },
+      {
+        "key": "C",
+        "text": "(98)₁₆"
+      },
+      {
+        "key": "D",
+        "text": "(52)₁₀"
+      }
+    ],
+    "answer": [
+      "A"
+    ],
+    "source": "《计算机组成原理》选择与判断题背题汇总",
+    "answerSource": "腾讯文档标注答案"
+  },
+  {
+    "id": 2026122436,
+    "type": "single",
+    "topic": "单选题",
+    "number": 36,
+    "question": "在小型或微型计算机里，普遍采用的字符编码是（ ）。",
+    "options": [
+      {
+        "key": "A",
+        "text": "BCD 码（Binary-Coded Decimal，二进制编码的十进制数）"
+      },
+      {
+        "key": "B",
+        "text": "16 进制"
+      },
+      {
+        "key": "C",
+        "text": "格雷码"
+      },
+      {
+        "key": "D",
+        "text": "ASCII 码（American Standard Code for Information Interchange，美国信息交换标准代码）"
+      }
+    ],
+    "answer": [
+      "D"
+    ],
+    "source": "《计算机组成原理》选择与判断题背题汇总",
+    "answerSource": "腾讯文档标注答案"
+  },
+  {
+    "id": 2026122437,
+    "type": "single",
+    "topic": "单选题",
+    "number": 37,
+    "question": "在主存和 CPU 之间增加 Cache（高速缓冲存储器）存储器的目的是（ ）。",
+    "options": [
+      {
+        "key": "A",
+        "text": "增加内存容量"
+      },
+      {
+        "key": "B",
+        "text": "提高内存可靠性"
+      },
+      {
+        "key": "C",
+        "text": "解决 CPU 和主存之间的速度匹配问题"
+      },
+      {
+        "key": "D",
+        "text": "增加内存容量，同时加快存取速度"
+      }
+    ],
+    "answer": [
+      "C"
+    ],
+    "source": "《计算机组成原理》选择与判断题背题汇总",
+    "answerSource": "腾讯文档标注答案"
+  },
+  {
+    "id": 2026122438,
+    "type": "single",
+    "topic": "单选题",
+    "number": 38,
+    "question": "设 [X]补 = 1.X₁X₂X₃X₄，当满足（ ）时，X < -1/2 成立。",
+    "options": [
+      {
+        "key": "A",
+        "text": "X₁ 必为 1，X₂X₃X₄ 至少有一个为 1"
+      },
+      {
+        "key": "B",
+        "text": "X₁ 必为 1，X₂X₃X₄ 任意"
+      },
+      {
+        "key": "C",
+        "text": "X₁ 必为 0，X₂X₃X₄ 至少有一个为 1"
+      },
+      {
+        "key": "D",
+        "text": "X₁ 必为 0，X₂X₃X₄ 任意"
+      }
+    ],
+    "answer": [
+      "D"
+    ],
+    "source": "《计算机组成原理》选择与判断题背题汇总",
+    "answerSource": "腾讯文档标注答案",
+    "explanation": "【原文勘误】选项中的后 3 位应为 X₂X₃X₄；X₁=0 时真值 < −1/2。"
+  },
+  {
+    "id": 2026122439,
+    "type": "single",
+    "topic": "单选题",
+    "number": 39,
+    "question": "下列浮点数中用补码表示尾数，符合规格化的编码是（ ）。",
+    "options": [
+      {
+        "key": "A",
+        "text": "1.1011 × 2⁻³"
+      },
+      {
+        "key": "B",
+        "text": "1.0011 × 2³"
+      },
+      {
+        "key": "C",
+        "text": "0.0101 × 2⁻³"
+      },
+      {
+        "key": "D",
+        "text": "0.0011 × 2³"
+      }
+    ],
+    "answer": [
+      "B"
+    ],
+    "source": "《计算机组成原理》选择与判断题背题汇总",
+    "answerSource": "腾讯文档标注答案"
+  },
+  {
+    "id": 2026122440,
+    "type": "single",
+    "topic": "单选题",
+    "number": 40,
+    "question": "对于 IEEE 754（电气和电子工程师协会 754 浮点数标准）格式的浮点数，下列描述正确的是（ ）。",
+    "options": [
+      {
+        "key": "A",
+        "text": "阶码用移码表示，尾数用原码表示"
+      },
+      {
+        "key": "B",
+        "text": "阶码和尾数都用补码表示"
+      },
+      {
+        "key": "C",
+        "text": "阶码和尾数都用原码表示"
+      },
+      {
+        "key": "D",
+        "text": "阶码用移码表示，尾数用补码表示"
+      }
+    ],
+    "answer": [
+      "A"
+    ],
+    "source": "《计算机组成原理》选择与判断题背题汇总",
+    "answerSource": "腾讯文档标注答案"
+  },
+  {
+    "id": 2026122441,
+    "type": "single",
+    "topic": "单选题",
+    "number": 41,
+    "question": "多体交叉存储器组织方式分为高位多体交叉和低位多体交叉。某存储器容量为 128B，由 16 片 8B 的存储模块构成，存储器按字节编址，采用高位交叉方式组织。该存储器地址共（ ）位，其中高（ ）位为模块地址。",
+    "options": [
+      {
+        "key": "A",
+        "text": "7，4"
+      },
+      {
+        "key": "B",
+        "text": "128，4"
+      },
+      {
+        "key": "C",
+        "text": "128，3"
+      },
+      {
+        "key": "D",
+        "text": "7，3"
+      }
+    ],
+    "answer": [
+      "A"
+    ],
+    "source": "《计算机组成原理》选择与判断题背题汇总",
+    "answerSource": "腾讯文档标注答案"
+  },
+  {
+    "id": 2026122442,
+    "type": "single",
+    "topic": "单选题",
+    "number": 42,
+    "question": "假定用若干个 2K×4 位的芯片组成一个 8K×8 位的存储器，则地址 0B1FH 所在芯片的最小地址是（ ）。",
+    "options": [
+      {
+        "key": "A",
+        "text": "0000H"
+      },
+      {
+        "key": "B",
+        "text": "0600H"
+      },
+      {
+        "key": "C",
+        "text": "0700H"
+      },
+      {
+        "key": "D",
+        "text": "0800H"
+      }
+    ],
+    "answer": [
+      "D"
+    ],
+    "source": "《计算机组成原理》选择与判断题背题汇总",
+    "answerSource": "腾讯文档标注答案",
+    "explanation": "【原文勘误】原始题库误标 A；0B1FH 位于 0800H～0FFFH，选 D。"
+  },
+  {
+    "id": 2026122443,
+    "type": "single",
+    "topic": "单选题",
+    "number": 43,
+    "question": "计算机中指令和数据均以二进制形式存放在存储器中，CPU 区分它们的依据是（ ）。",
+    "options": [
+      {
+        "key": "A",
+        "text": "指令操作码的译码结果"
+      },
+      {
+        "key": "B",
+        "text": "指令和数据的寻址方式"
+      },
+      {
+        "key": "C",
+        "text": "指令周期的不同阶段"
+      },
+      {
+        "key": "D",
+        "text": "指令和数据所在的存储单元"
+      }
+    ],
+    "answer": [
+      "C"
+    ],
+    "source": "《计算机组成原理》选择与判断题背题汇总",
+    "answerSource": "腾讯文档标注答案"
+  },
+  {
+    "id": 2026122444,
+    "type": "single",
+    "topic": "单选题",
+    "number": 44,
+    "question": "假定有 4 个整数用 8 位补码分别表示为 r1=FEH，r2=F2H，r3=90H，r4=F8H。若将运算结果存放在一个 8 位寄存器中，则下列运算会发生溢出的是（ ）。",
+    "options": [
+      {
+        "key": "A",
+        "text": "r1×r2"
+      },
+      {
+        "key": "B",
+        "text": "r2×r3"
+      },
+      {
+        "key": "C",
+        "text": "r1×r4"
+      },
+      {
+        "key": "D",
+        "text": "r2×r4"
+      }
+    ],
+    "answer": [
+      "B"
+    ],
+    "source": "《计算机组成原理》选择与判断题背题汇总",
+    "answerSource": "腾讯文档标注答案"
+  },
+  {
+    "id": 2026122445,
+    "type": "single",
+    "topic": "单选题",
+    "number": 45,
+    "question": "某计算机字长为 16 位，主存按字节编址，转移指令采用相对寻址，由两个字节组成，第一字节为操作码字段，第二字节为相对位移量字段。假定取指令时，每取一个字节 PC 自动加 1。若某转移指令所在主存地址为 2000H，相对位移量字段的内容为 06H，则该转移指令成功转移后的目标地址是（ ）。",
+    "options": [
+      {
+        "key": "A",
+        "text": "2006H"
+      },
+      {
+        "key": "B",
+        "text": "2007H"
+      },
+      {
+        "key": "C",
+        "text": "2008H"
+      },
+      {
+        "key": "D",
+        "text": "2009H"
+      }
+    ],
+    "answer": [
+      "C"
+    ],
+    "source": "《计算机组成原理》选择与判断题背题汇总",
+    "answerSource": "腾讯文档标注答案"
+  },
+  {
+    "id": 2026122446,
+    "type": "single",
+    "topic": "单选题",
+    "number": 46,
+    "question": "假定一台计算机的显存用 DRAM（Dynamic Random Access Memory，动态随机存取存储器）芯片实现，若要求显示分辨率为 1024 像素×856 像素，颜色深度为 24 位，帧频为 85Hz，显存总带宽的 50% 用来刷新屏幕，则需要的显存总带宽至少约为（ ）。",
+    "options": [
+      {
+        "key": "A",
+        "text": "979 Mbit/s"
+      },
+      {
+        "key": "B",
+        "text": "1958 Mbit/s"
+      },
+      {
+        "key": "C",
+        "text": "4769 Mbit/s"
+      },
+      {
+        "key": "D",
+        "text": "7864 Mbit/s"
+      }
+    ],
+    "answer": [
+      "B"
+    ],
+    "source": "《计算机组成原理》选择与判断题背题汇总",
+    "answerSource": "腾讯文档标注答案",
+    "explanation": "【原文勘误】文档标答 B 对应 800×600。按当前题干 1024×856 计算为约 3576 Mbit/s，四个选项均不正确；练习按文档标答 B 计分。"
+  },
+  {
+    "id": 2026122447,
+    "type": "single",
+    "topic": "单选题",
+    "number": 47,
+    "question": "IEEE 754（电气和电子工程师协会 754 浮点数标准）单精度浮点数，阶码、尾数分别占用位数为（ ）。",
+    "options": [
+      {
+        "key": "A",
+        "text": "7 位、24 位"
+      },
+      {
+        "key": "B",
+        "text": "8 位、23 位"
+      },
+      {
+        "key": "C",
+        "text": "11 位、52 位"
+      },
+      {
+        "key": "D",
+        "text": "8 位、24 位"
+      }
+    ],
+    "answer": [
+      "B"
+    ],
+    "source": "《计算机组成原理》选择与判断题背题汇总",
+    "answerSource": "腾讯文档标注答案"
+  },
+  {
+    "id": 2026122448,
+    "type": "single",
+    "topic": "单选题",
+    "number": 48,
+    "question": "磁盘存储器平均存取时间不包含以下哪一项（ ）。",
+    "options": [
+      {
+        "key": "A",
+        "text": "寻道时间"
+      },
+      {
+        "key": "B",
+        "text": "旋转等待时间"
+      },
+      {
+        "key": "C",
+        "text": "数据传输时间"
+      },
+      {
+        "key": "D",
+        "text": "CPU 取指时间"
+      }
+    ],
+    "answer": [
+      "D"
+    ],
+    "source": "《计算机组成原理》选择与判断题背题汇总",
+    "answerSource": "腾讯文档标注答案"
+  },
+  {
+    "id": 2026122449,
+    "type": "single",
+    "topic": "单选题",
+    "number": 49,
+    "question": "指令中，能够直接指定内存单元地址的寻址方式是（ ）。",
+    "options": [
+      {
+        "key": "A",
+        "text": "立即数寻址"
+      },
+      {
+        "key": "B",
+        "text": "直接寻址"
+      },
+      {
+        "key": "C",
+        "text": "寄存器间接寻址"
+      },
+      {
+        "key": "D",
+        "text": "变址寻址"
+      }
+    ],
+    "answer": [
+      "B"
+    ],
+    "source": "《计算机组成原理》选择与判断题背题汇总",
+    "answerSource": "腾讯文档标注答案"
+  },
+  {
+    "id": 2026122450,
+    "type": "single",
+    "topic": "单选题",
+    "number": 50,
+    "question": "指令中，用寄存器指定操作数在内存单元地址的寻址方式是（ ）。",
+    "options": [
+      {
+        "key": "A",
+        "text": "立即数寻址"
+      },
+      {
+        "key": "B",
+        "text": "直接寻址"
+      },
+      {
+        "key": "C",
+        "text": "寄存器间接寻址"
+      },
+      {
+        "key": "D",
+        "text": "变址寻址"
+      }
+    ],
+    "answer": [
+      "C"
+    ],
+    "source": "《计算机组成原理》选择与判断题背题汇总",
+    "answerSource": "腾讯文档标注答案"
+  },
+  {
+    "id": 2026122451,
+    "type": "single",
+    "topic": "单选题",
+    "number": 51,
+    "question": "Cache（高速缓冲存储器）采用写回法（Write Back）时，每个 Cache 行至少需要设置（ ）。",
+    "options": [
+      {
+        "key": "A",
+        "text": "一个有效位"
+      },
+      {
+        "key": "B",
+        "text": "两个有效位"
+      },
+      {
+        "key": "C",
+        "text": "一个标记位"
+      },
+      {
+        "key": "D",
+        "text": "一个有效位和一个修改位（脏位）"
+      }
+    ],
+    "answer": [
+      "D"
+    ],
+    "source": "《计算机组成原理》选择与判断题背题汇总",
+    "answerSource": "腾讯文档标注答案"
+  },
+  {
+    "id": 2026122452,
+    "type": "single",
+    "topic": "单选题",
+    "number": 52,
+    "question": "下列因素中，不影响 Cache（高速缓冲存储器）命中率的是（ ）。",
+    "options": [
+      {
+        "key": "A",
+        "text": "Cache 的容量"
+      },
+      {
+        "key": "B",
+        "text": "主存的容量"
+      },
+      {
+        "key": "C",
+        "text": "Cache 块的大小"
+      },
+      {
+        "key": "D",
+        "text": "替换算法"
+      }
+    ],
+    "answer": [
+      "B"
+    ],
+    "source": "《计算机组成原理》选择与判断题背题汇总",
+    "answerSource": "腾讯文档标注答案"
+  },
+  {
+    "id": 2026122453,
+    "type": "single",
+    "topic": "单选题",
+    "number": 53,
+    "question": "在一条指令的整个流程中，由若干个相对独立的阶段构成，每个阶段被定义为一个机器周期。以下机器周期中，一定是每条指令都会经历的是（ ）。",
+    "options": [
+      {
+        "key": "A",
+        "text": "取指周期"
+      },
+      {
+        "key": "B",
+        "text": "取数周期"
+      },
+      {
+        "key": "C",
+        "text": "写回周期"
+      },
+      {
+        "key": "D",
+        "text": "中断周期"
+      }
+    ],
+    "answer": [
+      "A"
+    ],
+    "source": "《计算机组成原理》选择与判断题背题汇总",
+    "answerSource": "腾讯文档标注答案"
+  },
+  {
+    "id": 2026122454,
+    "type": "single",
+    "topic": "单选题",
+    "number": 54,
+    "question": "16 位补码所能表示的整数范围是（ ）。",
+    "options": [
+      {
+        "key": "A",
+        "text": "-2¹⁶ ～ 2¹⁶-1"
+      },
+      {
+        "key": "B",
+        "text": "-2¹⁵ ～ 2¹⁵"
+      },
+      {
+        "key": "C",
+        "text": "-2¹⁵ ～ 2¹⁵-1"
+      },
+      {
+        "key": "D",
+        "text": "0 ～ 2¹⁶-1"
+      }
+    ],
+    "answer": [
+      "C"
+    ],
+    "source": "《计算机组成原理》选择与判断题背题汇总",
+    "answerSource": "腾讯文档标注答案"
+  },
+  {
+    "id": 2026122455,
+    "type": "single",
+    "topic": "单选题",
+    "number": 55,
+    "question": "在四体低位交叉编址的存储器中，连续地址 0、1、2、3 分别位于（ ）。",
+    "options": [
+      {
+        "key": "A",
+        "text": "四个不同的模块"
+      },
+      {
+        "key": "B",
+        "text": "同一个模块的 4 个不同单元"
+      },
+      {
+        "key": "C",
+        "text": "两个不同的模块"
+      },
+      {
+        "key": "D",
+        "text": "无法确定"
+      }
+    ],
+    "answer": [
+      "A"
+    ],
+    "source": "《计算机组成原理》选择与判断题背题汇总",
+    "answerSource": "腾讯文档标注答案"
+  },
+  {
+    "id": 2026122456,
+    "type": "single",
+    "topic": "单选题",
+    "number": 56,
+    "question": "总线带宽主要取决于（ ）。",
+    "options": [
+      {
+        "key": "A",
+        "text": "总线的物理长度"
+      },
+      {
+        "key": "B",
+        "text": "总线宽度和总线工作频率"
+      },
+      {
+        "key": "C",
+        "text": "CPU 主频"
+      },
+      {
+        "key": "D",
+        "text": "内存容量"
+      }
+    ],
+    "answer": [
+      "B"
+    ],
+    "source": "《计算机组成原理》选择与判断题背题汇总",
+    "answerSource": "腾讯文档标注答案"
+  },
+  {
+    "id": 2026122457,
+    "type": "single",
+    "topic": "单选题",
+    "number": 57,
+    "question": "双端口存储器的主要特点是（ ）。",
+    "options": [
+      {
+        "key": "A",
+        "text": "两个端口不能同时访问"
+      },
+      {
+        "key": "B",
+        "text": "容量是普通存储器的两倍"
+      },
+      {
+        "key": "C",
+        "text": "只能用作 Cache"
+      },
+      {
+        "key": "D",
+        "text": "具有两套独立的读写端口，可同时访问不同存储单元"
+      }
+    ],
+    "answer": [
+      "D"
+    ],
+    "source": "《计算机组成原理》选择与判断题背题汇总",
+    "answerSource": "腾讯文档标注答案"
+  },
+  {
+    "id": 2026122458,
+    "type": "single",
+    "topic": "单选题",
+    "number": 58,
+    "question": "CPU 响应外部设备中断请求的时间是（ ）。",
+    "options": [
+      {
+        "key": "A",
+        "text": "取指周期结束时"
+      },
+      {
+        "key": "B",
+        "text": "一条指令执行结束时"
+      },
+      {
+        "key": "C",
+        "text": "任意时刻"
+      },
+      {
+        "key": "D",
+        "text": "一个机器周期结束时"
+      }
+    ],
+    "answer": [
+      "B"
+    ],
+    "source": "《计算机组成原理》选择与判断题背题汇总",
+    "answerSource": "腾讯文档标注答案"
+  },
+  {
+    "id": 2026122459,
+    "type": "single",
+    "topic": "单选题",
+    "number": 59,
+    "question": "某机主频为 1GHz，平均每条指令需 4 个时钟周期，则该机的运算速度约为（ ）。",
+    "options": [
+      {
+        "key": "A",
+        "text": "1000 MIPS（Million Instructions Per Second，每秒百万条指令）"
+      },
+      {
+        "key": "B",
+        "text": "4 MIPS"
+      },
+      {
+        "key": "C",
+        "text": "250 MIPS"
+      },
+      {
+        "key": "D",
+        "text": "4000 MIPS"
+      }
+    ],
+    "answer": [
+      "C"
+    ],
+    "source": "《计算机组成原理》选择与判断题背题汇总",
+    "answerSource": "腾讯文档标注答案"
+  },
+  {
+    "id": 2026122460,
+    "type": "single",
+    "topic": "单选题",
+    "number": 60,
+    "question": "根据指令的地址码所取出的内容是操作数的地址，这种寻址方式称为（ ）。",
+    "options": [
+      {
+        "key": "A",
+        "text": "直接寻址"
+      },
+      {
+        "key": "B",
+        "text": "间接寻址"
+      },
+      {
+        "key": "C",
+        "text": "相对寻址"
+      },
+      {
+        "key": "D",
+        "text": "基址寻址"
+      }
+    ],
+    "answer": [
+      "B"
+    ],
+    "source": "《计算机组成原理》选择与判断题背题汇总",
+    "answerSource": "腾讯文档标注答案"
+  },
+  {
+    "id": 2026122461,
+    "type": "single",
+    "topic": "单选题",
+    "number": 61,
+    "question": "硬布线控制器中，控制信号由（ ）产生。",
+    "options": [
+      {
+        "key": "A",
+        "text": "组合逻辑电路"
+      },
+      {
+        "key": "B",
+        "text": "微指令"
+      },
+      {
+        "key": "C",
+        "text": "用户程序"
+      },
+      {
+        "key": "D",
+        "text": "控制存储器"
+      }
+    ],
+    "answer": [
+      "A"
+    ],
+    "source": "《计算机组成原理》选择与判断题背题汇总",
+    "answerSource": "腾讯文档标注答案"
+  },
+  {
+    "id": 2026122462,
+    "type": "single",
+    "topic": "单选题",
+    "number": 62,
+    "question": "相对寻址方式中，操作数的有效地址 EA（Effective Address，有效地址）为（ ）。",
+    "options": [
+      {
+        "key": "A",
+        "text": "EA = A"
+      },
+      {
+        "key": "B",
+        "text": "EA = (A)"
+      },
+      {
+        "key": "C",
+        "text": "EA = (PC) + A"
+      },
+      {
+        "key": "D",
+        "text": "EA = (IX) + A"
+      }
+    ],
+    "answer": [
+      "C"
+    ],
+    "source": "《计算机组成原理》选择与判断题背题汇总",
+    "answerSource": "腾讯文档标注答案"
+  },
+  {
+    "id": 2026122463,
+    "type": "single",
+    "topic": "单选题",
+    "number": 63,
+    "question": "程序查询方式的主要缺点是（ ）。",
+    "options": [
+      {
+        "key": "A",
+        "text": "硬件成本高，实现复杂"
+      },
+      {
+        "key": "B",
+        "text": "同一时刻只能连接一台设备"
+      },
+      {
+        "key": "C",
+        "text": "CPU 反复查询设备状态，与设备串行工作，效率低"
+      },
+      {
+        "key": "D",
+        "text": "数据传送速度太快，不易控制"
+      }
+    ],
+    "answer": [
+      "C"
+    ],
+    "source": "《计算机组成原理》选择与判断题背题汇总",
+    "answerSource": "腾讯文档标注答案"
+  },
+  {
+    "id": 2026122464,
+    "type": "single",
+    "topic": "判断题",
+    "number": 1,
+    "question": "计算机的三级存储系统是指 CACHE（高速缓冲存储器）、主存储器和辅助存储器。",
+    "options": [
+      {
+        "key": "A",
+        "text": "正确（T）"
+      },
+      {
+        "key": "B",
+        "text": "错误（F）"
+      }
+    ],
+    "answer": [
+      "A"
+    ],
+    "source": "《计算机组成原理》选择与判断题背题汇总",
+    "answerSource": "腾讯文档标注答案"
+  },
+  {
+    "id": 2026122465,
+    "type": "single",
+    "topic": "判断题",
+    "number": 2,
+    "question": "补码乘法采用布斯乘法时，执行 +X 并将部分积右移一位的条件是：乘数 Y 的最低两位为 11。",
+    "options": [
+      {
+        "key": "A",
+        "text": "正确（T）"
+      },
+      {
+        "key": "B",
+        "text": "错误（F）"
+      }
+    ],
+    "answer": [
+      "B"
+    ],
+    "source": "《计算机组成原理》选择与判断题背题汇总",
+    "answerSource": "腾讯文档标注答案"
+  },
+  {
+    "id": 2026122466,
+    "type": "single",
+    "topic": "判断题",
+    "number": 3,
+    "question": "采用独立编址方式时，I/O（Input/Output，输入输出）端口地址和主存地址可能存在地址重叠。",
+    "options": [
+      {
+        "key": "A",
+        "text": "正确（T）"
+      },
+      {
+        "key": "B",
+        "text": "错误（F）"
+      }
+    ],
+    "answer": [
+      "A"
+    ],
+    "source": "《计算机组成原理》选择与判断题背题汇总",
+    "answerSource": "腾讯文档标注答案"
+  },
+  {
+    "id": 2026122467,
+    "type": "single",
+    "topic": "判断题",
+    "number": 4,
+    "question": "对硬盘的读写操作，采用的存储器存取方式是随机访问方式。",
+    "options": [
+      {
+        "key": "A",
+        "text": "正确（T）"
+      },
+      {
+        "key": "B",
+        "text": "错误（F）"
+      }
+    ],
+    "answer": [
+      "B"
+    ],
+    "source": "《计算机组成原理》选择与判断题背题汇总",
+    "answerSource": "腾讯文档标注答案"
+  },
+  {
+    "id": 2026122468,
+    "type": "single",
+    "topic": "判断题",
+    "number": 5,
+    "question": "时钟脉冲信号的宽度称为时钟周期，时钟周期的倒数为机器主频。",
+    "options": [
+      {
+        "key": "A",
+        "text": "正确（T）"
+      },
+      {
+        "key": "B",
+        "text": "错误（F）"
+      }
+    ],
+    "answer": [
+      "A"
+    ],
+    "source": "《计算机组成原理》选择与判断题背题汇总",
+    "answerSource": "腾讯文档标注答案",
+    "explanation": "按文档标答为正确；严格说时钟周期是相邻同类边沿的时间间隔，脉冲宽度不一定等于周期。"
+  },
+  {
+    "id": 2026122469,
+    "type": "single",
+    "topic": "判断题",
+    "number": 6,
+    "question": "只有定点运算才可能溢出，浮点运算不会产生溢出。",
+    "options": [
+      {
+        "key": "A",
+        "text": "正确（T）"
+      },
+      {
+        "key": "B",
+        "text": "错误（F）"
+      }
+    ],
+    "answer": [
+      "B"
+    ],
+    "source": "《计算机组成原理》选择与判断题背题汇总",
+    "answerSource": "腾讯文档标注答案"
+  },
+  {
+    "id": 2026122470,
+    "type": "single",
+    "topic": "判断题",
+    "number": 7,
+    "question": "有中断请求时，CPU 立即暂停执行当前指令，转去执行中断服务程序。",
+    "options": [
+      {
+        "key": "A",
+        "text": "正确（T）"
+      },
+      {
+        "key": "B",
+        "text": "错误（F）"
+      }
+    ],
+    "answer": [
+      "B"
+    ],
+    "source": "《计算机组成原理》选择与判断题背题汇总",
+    "answerSource": "腾讯文档标注答案"
+  },
+  {
+    "id": 2026122471,
+    "type": "single",
+    "topic": "判断题",
+    "number": 8,
+    "question": "程序控制类指令的功能是改变程序执行的顺序。",
+    "options": [
+      {
+        "key": "A",
+        "text": "正确（T）"
+      },
+      {
+        "key": "B",
+        "text": "错误（F）"
+      }
+    ],
+    "answer": [
+      "A"
+    ],
+    "source": "《计算机组成原理》选择与判断题背题汇总",
+    "answerSource": "腾讯文档标注答案"
+  },
+  {
+    "id": 2026122472,
+    "type": "single",
+    "topic": "判断题",
+    "number": 9,
+    "question": "主存容量的计算方式是（存储单元个数）×（存储字长）。",
+    "options": [
+      {
+        "key": "A",
+        "text": "正确（T）"
+      },
+      {
+        "key": "B",
+        "text": "错误（F）"
+      }
+    ],
+    "answer": [
+      "A"
+    ],
+    "source": "《计算机组成原理》选择与判断题背题汇总",
+    "answerSource": "腾讯文档标注答案"
+  },
+  {
+    "id": 2026122473,
+    "type": "single",
+    "topic": "判断题",
+    "number": 10,
+    "question": "键盘输入能引起外部中断。",
+    "options": [
+      {
+        "key": "A",
+        "text": "正确（T）"
+      },
+      {
+        "key": "B",
+        "text": "错误（F）"
+      }
+    ],
+    "answer": [
+      "A"
+    ],
+    "source": "《计算机组成原理》选择与判断题背题汇总",
+    "answerSource": "腾讯文档标注答案"
+  },
+  {
+    "id": 2026122474,
+    "type": "single",
+    "topic": "判断题",
+    "number": 11,
+    "question": "基址寻址属于偏移寻址方式。",
+    "options": [
+      {
+        "key": "A",
+        "text": "正确（T）"
+      },
+      {
+        "key": "B",
+        "text": "错误（F）"
+      }
+    ],
+    "answer": [
+      "A"
+    ],
+    "source": "《计算机组成原理》选择与判断题背题汇总",
+    "answerSource": "腾讯文档标注答案"
+  },
+  {
+    "id": 2026122475,
+    "type": "single",
+    "topic": "判断题",
+    "number": 12,
+    "question": "静态 RAM（SRAM，静态随机存取存储器）比动态 RAM（DRAM，动态随机存取存储器）速度快。",
+    "options": [
+      {
+        "key": "A",
+        "text": "正确（T）"
+      },
+      {
+        "key": "B",
+        "text": "错误（F）"
+      }
+    ],
+    "answer": [
+      "A"
+    ],
+    "source": "《计算机组成原理》选择与判断题背题汇总",
+    "answerSource": "腾讯文档标注答案"
+  },
+  {
+    "id": 2026122476,
+    "type": "single",
+    "topic": "判断题",
+    "number": 13,
+    "question": "RAM（随机存取存储器）和 ROM（只读存储器）都采用顺序存取方式进行信息访问。",
+    "options": [
+      {
+        "key": "A",
+        "text": "正确（T）"
+      },
+      {
+        "key": "B",
+        "text": "错误（F）"
+      }
+    ],
+    "answer": [
+      "B"
+    ],
+    "source": "《计算机组成原理》选择与判断题背题汇总",
+    "answerSource": "腾讯文档标注答案"
+  },
+  {
+    "id": 2026122477,
+    "type": "single",
+    "topic": "判断题",
+    "number": 14,
+    "question": "在小型或微型计算机里，普遍采用的字符编码是 BCD 码。",
+    "options": [
+      {
+        "key": "A",
+        "text": "正确（T）"
+      },
+      {
+        "key": "B",
+        "text": "错误（F）"
+      }
+    ],
+    "answer": [
+      "B"
+    ],
+    "source": "《计算机组成原理》选择与判断题背题汇总",
+    "answerSource": "腾讯文档标注答案"
+  },
+  {
+    "id": 2026122478,
+    "type": "single",
+    "topic": "判断题",
+    "number": 15,
+    "question": "由 3 个“1”和 5 个“0”组成的 8 位二进制原码，能表示的最小整数是 -96。",
+    "options": [
+      {
+        "key": "A",
+        "text": "正确（T）"
+      },
+      {
+        "key": "B",
+        "text": "错误（F）"
+      }
+    ],
+    "answer": [
+      "A"
+    ],
+    "source": "《计算机组成原理》选择与判断题背题汇总",
+    "answerSource": "腾讯文档标注答案"
+  },
+  {
+    "id": 2026122479,
+    "type": "single",
+    "topic": "判断题",
+    "number": 16,
+    "question": "奇偶校验法形成的校验码可能有两种编码。",
+    "options": [
+      {
+        "key": "A",
+        "text": "正确（T）"
+      },
+      {
+        "key": "B",
+        "text": "错误（F）"
+      }
+    ],
+    "answer": [
+      "A"
+    ],
+    "source": "《计算机组成原理》选择与判断题背题汇总",
+    "answerSource": "腾讯文档标注答案"
+  },
+  {
+    "id": 2026122480,
+    "type": "single",
+    "topic": "判断题",
+    "number": 17,
+    "question": "I/O（Input/Output，输入输出）指令实现的数据传送通常发生在通用寄存器和 I/O 设备之间。",
+    "options": [
+      {
+        "key": "A",
+        "text": "正确（T）"
+      },
+      {
+        "key": "B",
+        "text": "错误（F）"
+      }
+    ],
+    "answer": [
+      "A"
+    ],
+    "source": "《计算机组成原理》选择与判断题背题汇总",
+    "answerSource": "腾讯文档标注答案"
+  },
+  {
+    "id": 2026122481,
+    "type": "single",
+    "topic": "判断题",
+    "number": 18,
+    "question": "CPU 只有在处于中断允许状态时，才能响应外部设备的中断请求。",
+    "options": [
+      {
+        "key": "A",
+        "text": "正确（T）"
+      },
+      {
+        "key": "B",
+        "text": "错误（F）"
+      }
+    ],
+    "answer": [
+      "A"
+    ],
+    "source": "《计算机组成原理》选择与判断题背题汇总",
+    "answerSource": "腾讯文档标注答案",
+    "explanation": "按文档标答为正确；严谨地说，这里指可屏蔽外部中断，不包括不可屏蔽中断。"
+  },
+  {
+    "id": 2026122482,
+    "type": "single",
+    "topic": "判断题",
+    "number": 19,
+    "question": "一个 32×32 点阵规模的汉字字形码需要使用 1024 个字节表示。",
+    "options": [
+      {
+        "key": "A",
+        "text": "正确（T）"
+      },
+      {
+        "key": "B",
+        "text": "错误（F）"
+      }
+    ],
+    "answer": [
+      "B"
+    ],
+    "source": "《计算机组成原理》选择与判断题背题汇总",
+    "answerSource": "腾讯文档标注答案"
+  },
+  {
+    "id": 2026122483,
+    "type": "single",
+    "topic": "判断题",
+    "number": 20,
+    "question": "指令寄存器（IR，Instruction Register）的功能是存放下一条指令。",
+    "options": [
+      {
+        "key": "A",
+        "text": "正确（T）"
+      },
+      {
+        "key": "B",
+        "text": "错误（F）"
+      }
+    ],
+    "answer": [
+      "B"
+    ],
+    "source": "《计算机组成原理》选择与判断题背题汇总",
+    "answerSource": "腾讯文档标注答案"
+  },
+  {
+    "id": 2026122484,
+    "type": "single",
+    "topic": "判断题",
+    "number": 21,
+    "question": "指令集体系结构（ISA，Instruction Set Architecture）包含 CPU 内部流水线的实现细节。",
+    "options": [
+      {
+        "key": "A",
+        "text": "正确（T）"
+      },
+      {
+        "key": "B",
+        "text": "错误（F）"
+      }
+    ],
+    "answer": [
+      "B"
+    ],
+    "source": "《计算机组成原理》选择与判断题背题汇总",
+    "answerSource": "腾讯文档标注答案"
+  },
+  {
+    "id": 2026122485,
+    "type": "single",
+    "topic": "判断题",
+    "number": 22,
+    "question": "ISA（Instruction Set Architecture，指令集体系结构）规定指令格式、寻址方式、数据类型。",
+    "options": [
+      {
+        "key": "A",
+        "text": "正确（T）"
+      },
+      {
+        "key": "B",
+        "text": "错误（F）"
+      }
+    ],
+    "answer": [
+      "A"
+    ],
+    "source": "《计算机组成原理》选择与判断题背题汇总",
+    "answerSource": "腾讯文档标注答案"
+  },
+  {
+    "id": 2026122486,
+    "type": "single",
+    "topic": "判断题",
+    "number": 23,
+    "question": "某指令功能为 R[r2] ← R[r1] + M[R[r0]]，其两个源操作数分别采用寄存器、寄存器间接寻址方式。该指令在取数及执行过程中需要用到的是通用寄存器、ALU（算术逻辑单元）、主存。",
+    "options": [
+      {
+        "key": "A",
+        "text": "正确（T）"
+      },
+      {
+        "key": "B",
+        "text": "错误（F）"
+      }
+    ],
+    "answer": [
+      "A"
+    ],
+    "source": "《计算机组成原理》选择与判断题背题汇总",
+    "answerSource": "腾讯文档标注答案"
+  },
+  {
+    "id": 2026122487,
+    "type": "single",
+    "topic": "判断题",
+    "number": 24,
+    "question": "若主存按字编址，存储字长为 32 位，共有 4G 个存储单元，则该主存容量为 16GB。",
+    "options": [
+      {
+        "key": "A",
+        "text": "正确（T）"
+      },
+      {
+        "key": "B",
+        "text": "错误（F）"
+      }
+    ],
+    "answer": [
+      "A"
+    ],
+    "source": "《计算机组成原理》选择与判断题背题汇总",
+    "answerSource": "腾讯文档标注答案"
+  },
+  {
+    "id": 2026122488,
+    "type": "single",
+    "topic": "判断题",
+    "number": 25,
+    "question": "硬布线控制器通过组合逻辑电路产生控制信号，当指令系统改变时，只需修改控制存储器中的微程序即可适应新指令。",
+    "options": [
+      {
+        "key": "A",
+        "text": "正确（T）"
+      },
+      {
+        "key": "B",
+        "text": "错误（F）"
+      }
+    ],
+    "answer": [
+      "B"
+    ],
+    "source": "《计算机组成原理》选择与判断题背题汇总",
+    "answerSource": "腾讯文档标注答案"
+  },
+  {
+    "id": 2026122489,
+    "type": "single",
+    "topic": "判断题",
+    "number": 26,
+    "question": "机器字长一定等于存储字长。",
+    "options": [
+      {
+        "key": "A",
+        "text": "正确（T）"
+      },
+      {
+        "key": "B",
+        "text": "错误（F）"
+      }
+    ],
+    "answer": [
+      "B"
+    ],
+    "source": "《计算机组成原理》选择与判断题背题汇总",
+    "answerSource": "腾讯文档标注答案"
+  },
+  {
+    "id": 2026122490,
+    "type": "single",
+    "topic": "判断题",
+    "number": 27,
+    "question": "在浮点数运算中，尾数发生溢出时进行舍入处理，不会影响阶码值。",
+    "options": [
+      {
+        "key": "A",
+        "text": "正确（T）"
+      },
+      {
+        "key": "B",
+        "text": "错误（F）"
+      }
+    ],
+    "answer": [
+      "B"
+    ],
+    "source": "《计算机组成原理》选择与判断题背题汇总",
+    "answerSource": "腾讯文档标注答案"
+  },
+  {
+    "id": 2026122491,
+    "type": "single",
+    "topic": "判断题",
+    "number": 28,
+    "question": "单周期 MIPS（无内部互锁流水级的微处理器）处理器的 CPI（Cycles Per Instruction，每条指令平均时钟周期数）= 1。",
+    "options": [
+      {
+        "key": "A",
+        "text": "正确（T）"
+      },
+      {
+        "key": "B",
+        "text": "错误（F）"
+      }
+    ],
+    "answer": [
+      "A"
+    ],
+    "source": "《计算机组成原理》选择与判断题背题汇总",
+    "answerSource": "腾讯文档标注答案"
+  },
+  {
+    "id": 2026122492,
+    "type": "single",
+    "topic": "判断题",
+    "number": 29,
+    "question": "CPU 在一条指令执行的任意时刻都可以响应中断请求，无需等到当前指令执行完毕。",
+    "options": [
+      {
+        "key": "A",
+        "text": "正确（T）"
+      },
+      {
+        "key": "B",
+        "text": "错误（F）"
+      }
+    ],
+    "answer": [
+      "B"
+    ],
+    "source": "《计算机组成原理》选择与判断题背题汇总",
+    "answerSource": "腾讯文档标注答案"
+  },
+  {
+    "id": 2026122493,
+    "type": "single",
+    "topic": "判断题",
+    "number": 30,
+    "question": "采用统一编址方式时，I/O 端口地址与主存地址不会重叠，因为二者使用不同的地址总线。",
+    "options": [
+      {
+        "key": "A",
+        "text": "正确（T）"
+      },
+      {
+        "key": "B",
+        "text": "错误（F）"
+      }
+    ],
+    "answer": [
+      "B"
+    ],
+    "source": "《计算机组成原理》选择与判断题背题汇总",
+    "answerSource": "腾讯文档标注答案"
+  },
+  {
+    "id": 2026122494,
+    "type": "single",
+    "topic": "判断题",
+    "number": 31,
+    "question": "单总线结构中，同一时刻可以有多个主设备同时使用总线传输数据。",
+    "options": [
+      {
+        "key": "A",
+        "text": "正确（T）"
+      },
+      {
+        "key": "B",
+        "text": "错误（F）"
+      }
+    ],
+    "answer": [
+      "B"
+    ],
+    "source": "《计算机组成原理》选择与判断题背题汇总",
+    "answerSource": "腾讯文档标注答案"
+  },
+  {
+    "id": 2026122495,
+    "type": "single",
+    "topic": "判断题",
+    "number": 32,
+    "question": "DMA（Direct Memory Access，直接存储器访问）控制器在数据传送阶段完全取代 CPU 对总线的控制，此时 CPU 无法访问主存。",
+    "options": [
+      {
+        "key": "A",
+        "text": "正确（T）"
+      },
+      {
+        "key": "B",
+        "text": "错误（F）"
+      }
+    ],
+    "answer": [
+      "A"
+    ],
+    "source": "《计算机组成原理》选择与判断题背题汇总",
+    "answerSource": "腾讯文档标注答案",
+    "explanation": "按文档标答为正确，适用于停止 CPU 访存的 DMA 独占总线方式；周期挪用并非整个传送阶段都禁止 CPU 访存。"
+  }
+]
