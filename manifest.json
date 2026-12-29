@@ -1,12 +1,12 @@
 {
   "name": "刷题簿",
   "short_name": "刷题簿",
-  "description": "网络互联、云计算与马原选择题练习",
+  "description": "计组、网络互联、云计算与马原离线刷题簿",
   "start_url": "./index.html",
   "scope": "./",
   "display": "standalone",
-  "background_color": "#f5f6fa",
-  "theme_color": "#4655ad",
+  "background_color": "#f4f1ea",
+  "theme_color": "#f4f1ea",
   "icons": [
     {
       "src": "./icon.svg",
