@@ -1,8 +1,9 @@
-const CACHE_NAME = "quiz-book-v8-coa-dedup";
+const CACHE_NAME = "quiz-book-v9-editorial-ui";
 const APP_FILES = [
   "./index.html",
   "./style.css",
   "./app.js",
+  "./assets/source-sans-3-latin.woff2",
   "./coa-questions.json",
   "./questions.json",
   "./cloud-questions.json",
